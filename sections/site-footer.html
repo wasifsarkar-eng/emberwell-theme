@@ -1,0 +1,104 @@
+
+
+<!-- ==================================================================
+     BLOCK O — NEWSLETTER
+     ================================================================== -->
+<section class="section section--dark">
+  <div class="shell">
+    <div class="kindling" data-reveal>
+      <div>
+        <h2 class="kindling__title display" data-copyed="news.title"><span data-slot-id="news.title" data-slot-kind="text">{{news.title}}</span></h2>
+        <p class="kindling__note" data-copyed="news.note"><span data-slot-id="news.note" data-slot-kind="text">{{news.note}}</span></p>
+      </div>
+      <form class="kindling__form" id="kindlingForm" novalidate>
+        <label class="sr-only" for="k-email"><span data-slot-id="page.label.1" data-slot-kind="text">{{page.label.1}}</span></label>
+        <input class="kindling__input" id="k-email" type="email" placeholder="{{page.placeholder.1}}" autocomplete="email" required>
+        <button class="btn btn--ember" type="submit"><span data-copyed="news.cta"><span data-slot-id="news.cta" data-slot-kind="text">{{news.cta}}</span></span><span class="btn__dot"></span></button>
+        <p class="kindling__msg" id="kindlingMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==================================================================
+     BLOCK P — FOOTER
+     ================================================================== -->
+<footer class="footer">
+  <div class="shell">
+    <p class="footer__mark" aria-hidden="true" data-copyed="footer.mark"><span data-slot-id="footer.mark" data-slot-kind="text">{{footer.mark}}</span></p>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <p class="footer__heading" data-copyed="footer.brand"><span data-slot-id="footer.brand" data-slot-kind="logo">Emberwell</span></p>
+        <p class="footer__blurb" data-copyed="footer.blurb"><span data-slot-id="footer.blurb" data-slot-kind="text">{{footer.blurb}}</span></p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.3-1.3 1.3-1.3H17V2.6c-.4 0-1.4-.1-2.5-.1-2.4 0-4 1.5-4 4.2v1.8H8V12h2.5v9.4h3V12h2.6l.4-3.5H14Z"/></svg>
+          </a>
+          <a href="#" aria-label="Threads">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21c-5 0-8-3.4-8-9s3-9 8-9c3.6 0 6 1.6 7.1 4.3"/><path d="M9.4 13.6c0-1.7 1.6-2.8 3.7-2.8 3 0 4.3 1.6 4.3 4.2 0 2-1.2 3.4-2.8 3.4-1.4 0-2.3-.9-2.5-2.4-.3-2.6.9-4.6 4.1-4.6"/></svg>
+          </a>
+          <a href="#" aria-label="Newsletter">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__heading" data-copyed="footer.col2.heading"><span data-slot-id="footer.col2.heading" data-slot-kind="text">{{footer.col2.heading}}</span></p>
+        <a class="footer__link" href="#menu" data-copyed="footer.col2.1"><span data-slot-id="footer.col2.1" data-slot-kind="text">{{footer.col2.1}}</span></a>
+        <a class="footer__link" href="#story" data-copyed="footer.col2.2"><span data-slot-id="footer.col2.2" data-slot-kind="text">{{footer.col2.2}}</span></a>
+        <a class="footer__link" href="#chef" data-copyed="footer.col2.3"><span data-slot-id="footer.col2.3" data-slot-kind="text">{{footer.col2.3}}</span></a>
+        <a class="footer__link" href="#gallery" data-copyed="footer.col2.4"><span data-slot-id="footer.col2.4" data-slot-kind="text">{{footer.col2.4}}</span></a>
+        <a class="footer__link" href="#press" data-copyed="footer.col2.5"><span data-slot-id="footer.col2.5" data-slot-kind="text">{{footer.col2.5}}</span></a>
+        <a class="footer__link" href="mailto:work@emberwell.example" data-copyed="footer.col2.6"><span data-slot-id="footer.col2.6" data-slot-kind="text">{{footer.col2.6}}</span></a>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__heading" data-copyed="footer.col3.heading"><span data-slot-id="footer.col3.heading" data-slot-kind="text">{{footer.col3.heading}}</span></p>
+        <a class="footer__link" href="#reserve" data-copyed="footer.col3.1"><span data-slot-id="footer.col3.1" data-slot-kind="text">{{footer.col3.1}}</span></a>
+        <a class="footer__link" href="#private" data-copyed="footer.col3.2"><span data-slot-id="footer.col3.2" data-slot-kind="text">{{footer.col3.2}}</span></a>
+        <a class="footer__link" href="#visit" data-copyed="footer.col3.3"><span data-slot-id="footer.col3.3" data-slot-kind="text">{{footer.col3.3}}</span></a>
+        <a class="footer__link" href="#faq" data-copyed="footer.col3.4"><span data-slot-id="footer.col3.4" data-slot-kind="text">{{footer.col3.4}}</span></a>
+        <a class="footer__link" href="#" data-copyed="footer.col3.5"><span data-slot-id="footer.col3.5" data-slot-kind="text">{{footer.col3.5}}</span></a>
+        <a class="footer__link" href="tel:+15550142" data-copyed="footer.col3.6"><span data-slot-id="footer.col3.6" data-slot-kind="text">{{footer.col3.6}}</span></a>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__heading" data-copyed="footer.col4.heading"><span data-slot-id="footer.col4.heading" data-slot-kind="text">{{footer.col4.heading}}</span></p>
+        <p class="footer__link" style="cursor:default" data-copyed="footer.hours.1"><span data-slot-id="footer.hours.1" data-slot-kind="text">{{footer.hours.1}}</span></p>
+        <p class="footer__link" style="cursor:default" data-copyed="footer.hours.2"><span data-slot-id="footer.hours.2" data-slot-kind="text">{{footer.hours.2}}</span></p>
+        <p class="footer__link" style="cursor:default" data-copyed="footer.hours.3"><span data-slot-id="footer.hours.3" data-slot-kind="text">{{footer.hours.3}}</span></p>
+        <p class="footer__link" style="cursor:default" data-copyed="footer.hours.4"><span data-slot-id="footer.hours.4" data-slot-kind="text">{{footer.hours.4}}</span></p>
+        <p class="footer__link" style="cursor:default;margin-top:.5rem" data-copyed="footer.address"><span data-slot-id="footer.address" data-slot-kind="text">{{footer.address}}</span></p>
+      </div>
+    </div>
+
+    <p class="footer__allergen" data-copyed="footer.allergen"><span data-slot-id="footer.allergen" data-slot-kind="text">{{footer.allergen}}</span></p>
+
+    <div class="footer__bar">
+      <span>© <span id="year">2026</span> <span data-copyed="footer.copyright"><span data-slot-id="footer.copyright" data-slot-kind="text">{{footer.copyright}}</span></span></span>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="#"><span data-slot-id="page.a.2" data-slot-kind="text">{{page.a.2}}</span></a>
+        <a href="#"><span data-slot-id="page.a.3" data-slot-kind="text">{{page.a.3}}</span></a>
+        <a href="#"><span data-slot-id="page.a.4" data-slot-kind="text">{{page.a.4}}</span></a>
+        <a href="#"><span data-slot-id="page.a.5" data-slot-kind="text">{{page.a.5}}</span></a>
+        <a href="#top"><span data-slot-id="page.a.6" data-slot-kind="text">{{page.a.6}}</span></a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<div class="dishpeek" id="dishPeek" aria-hidden="true"><img alt="" decoding="async" loading="lazy"></div>
+
+<div class="stickycta" id="stickyCta">
+  <a class="btn btn--ember" href="#reserve"><span data-copyed="sticky.cta"><span data-slot-id="sticky.cta" data-slot-kind="text">{{sticky.cta}}</span></span><span class="btn__dot"></span></a>
+</div>
+
+
+

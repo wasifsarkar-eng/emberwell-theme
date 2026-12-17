@@ -1,0 +1,2629 @@
+{
+  "order": [
+    "site-header",
+    "hero",
+    "story",
+    "menu",
+    "signatures",
+    "chef",
+    "gallery",
+    "press",
+    "private",
+    "reserve",
+    "visit",
+    "faq",
+    "site-footer"
+  ],
+  "bodyClass": "is-loading",
+  "seo": {
+    "title": "Emberwell — Live-fire kitchen & cellar",
+    "description": "Emberwell is a live-fire kitchen and cellar in the old Vance Street foundry. One hearth, six metres of oak coals, forty-two seats. Everything you eat has met the fire."
+  },
+  "sections": {
+    "site-header": {
+      "label": "Header & navigation",
+      "slots": [
+        {
+          "id": "nav.link.1",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.1"
+        },
+        {
+          "id": "nav.link.2",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.2"
+        },
+        {
+          "id": "nav.link.3",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.3"
+        },
+        {
+          "id": "nav.link.4",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.4"
+        },
+        {
+          "id": "nav.link.5",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.5"
+        },
+        {
+          "id": "nav.link.6",
+          "kind": "text",
+          "description": "Author-marked content for nav.link.6"
+        },
+        {
+          "id": "nav.phone",
+          "kind": "text",
+          "description": "Author-marked content for nav.phone"
+        },
+        {
+          "id": "nav.cta",
+          "kind": "text",
+          "description": "Author-marked content for nav.cta"
+        },
+        {
+          "id": "drawer.link.1",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.1"
+        },
+        {
+          "id": "drawer.link.2",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.2"
+        },
+        {
+          "id": "drawer.link.3",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.3"
+        },
+        {
+          "id": "drawer.link.4",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.4"
+        },
+        {
+          "id": "drawer.link.5",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.5"
+        },
+        {
+          "id": "drawer.link.6",
+          "kind": "text",
+          "description": "Author-marked content for drawer.link.6"
+        },
+        {
+          "id": "drawer.cta",
+          "kind": "text",
+          "description": "Author-marked content for drawer.cta"
+        },
+        {
+          "id": "drawer.phone",
+          "kind": "text",
+          "description": "Author-marked content for drawer.phone"
+        },
+        {
+          "id": "drawer.addr",
+          "kind": "text",
+          "description": "Author-marked content for drawer.addr"
+        },
+        {
+          "id": "page.p.1",
+          "kind": "text",
+          "description": "Body copy for page.p.1"
+        }
+      ],
+      "defaults": {
+        "nav.link.1": "Menu",
+        "nav.link.2": "The fire",
+        "nav.link.3": "Kitchen",
+        "nav.link.4": "Room",
+        "nav.link.5": "Private",
+        "nav.link.6": "Visit",
+        "nav.phone": "+1 555 0142",
+        "nav.cta": "Reserve",
+        "drawer.link.1": "Menu",
+        "drawer.link.2": "The fire",
+        "drawer.link.3": "Kitchen",
+        "drawer.link.4": "Room",
+        "drawer.link.5": "Private",
+        "drawer.link.6": "Visit",
+        "drawer.cta": "Reserve a table",
+        "drawer.phone": "+1 555 0142",
+        "drawer.addr": "18 Vance Street · Foundry Quarter",
+        "page.p.1": "Lighting the fire"
+      }
+    },
+    "hero": {
+      "label": "Hero section",
+      "slots": [
+        {
+          "id": "hero.img",
+          "kind": "image",
+          "description": "Author-marked src for hero.img"
+        },
+        {
+          "id": "hero.img.alt",
+          "kind": "text",
+          "description": "Alt text for the hero.img image"
+        },
+        {
+          "id": "hero.eyebrow.1",
+          "kind": "text",
+          "description": "Author-marked content for hero.eyebrow.1"
+        },
+        {
+          "id": "hero.eyebrow.2",
+          "kind": "text",
+          "description": "Author-marked content for hero.eyebrow.2"
+        },
+        {
+          "id": "hero.eyebrow.3",
+          "kind": "text",
+          "description": "Author-marked content for hero.eyebrow.3"
+        },
+        {
+          "id": "hero.title.1",
+          "kind": "text",
+          "description": "Author-marked data-line text for hero.title.1"
+        },
+        {
+          "id": "hero.title.2",
+          "kind": "text",
+          "description": "Author-marked data-line text for hero.title.2"
+        },
+        {
+          "id": "hero.lead",
+          "kind": "text",
+          "description": "Author-marked content for hero.lead"
+        },
+        {
+          "id": "hero.cta.1",
+          "kind": "text",
+          "description": "Author-marked content for hero.cta.1"
+        },
+        {
+          "id": "hero.cta.2",
+          "kind": "text",
+          "description": "Author-marked content for hero.cta.2"
+        },
+        {
+          "id": "tonight.label",
+          "kind": "text",
+          "description": "Author-marked content for tonight.label"
+        },
+        {
+          "id": "tonight.dt.1",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dt.1"
+        },
+        {
+          "id": "tonight.dd.1",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dd.1"
+        },
+        {
+          "id": "tonight.dt.2",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dt.2"
+        },
+        {
+          "id": "tonight.dd.2",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dd.2"
+        },
+        {
+          "id": "tonight.dt.3",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dt.3"
+        },
+        {
+          "id": "tonight.dd.3",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dd.3"
+        },
+        {
+          "id": "tonight.dt.4",
+          "kind": "text",
+          "description": "Author-marked content for tonight.dt.4"
+        },
+        {
+          "id": "tonight.seats.suffix",
+          "kind": "text",
+          "description": "Author-marked content for tonight.seats.suffix"
+        },
+        {
+          "id": "hero.scrollcue",
+          "kind": "text",
+          "description": "Author-marked content for hero.scrollcue"
+        },
+        {
+          "id": "ticker.1",
+          "kind": "text",
+          "description": "Author-marked content for ticker.1"
+        },
+        {
+          "id": "ticker.2",
+          "kind": "text",
+          "description": "Author-marked content for ticker.2"
+        },
+        {
+          "id": "ticker.3",
+          "kind": "text",
+          "description": "Author-marked content for ticker.3"
+        },
+        {
+          "id": "ticker.4",
+          "kind": "text",
+          "description": "Author-marked content for ticker.4"
+        },
+        {
+          "id": "ticker.5",
+          "kind": "text",
+          "description": "Author-marked content for ticker.5"
+        },
+        {
+          "id": "ticker.6",
+          "kind": "text",
+          "description": "Author-marked content for ticker.6"
+        },
+        {
+          "id": "ticker.7",
+          "kind": "text",
+          "description": "Author-marked content for ticker.7"
+        },
+        {
+          "id": "ticker.8",
+          "kind": "text",
+          "description": "Author-marked content for ticker.8"
+        },
+        {
+          "id": "top.span.1",
+          "kind": "text",
+          "description": "Body copy for top.span.1"
+        },
+        {
+          "id": "top.span.2",
+          "kind": "text",
+          "description": "Body copy for top.span.2"
+        }
+      ],
+      "defaults": {
+        "hero.img": "",
+        "hero.img.alt": "A signature dish, plated",
+        "hero.eyebrow.1": "Live-fire kitchen & cellar",
+        "hero.eyebrow.2": "Est. 2016",
+        "hero.eyebrow.3": "Foundry Quarter",
+        "hero.title.1": "0",
+        "hero.title.2": "1",
+        "hero.lead": "One hearth, six metres of oak coals, and forty-two seats. We write the menu at four and cook every plate of it over open flame — no gas, no ovens, no exceptions.",
+        "hero.cta.1": "Reserve a table",
+        "hero.cta.2": "See tonight's menu",
+        "tonight.label": "Service is open",
+        "tonight.dt.1": "Burning tonight",
+        "tonight.dd.1": "Oak & almond",
+        "tonight.dt.2": "Coals lit",
+        "tonight.dd.2": "16:00",
+        "tonight.dt.3": "Last table",
+        "tonight.dd.3": "22:00",
+        "tonight.dt.4": "Tonight",
+        "tonight.seats.suffix": "tables left",
+        "hero.scrollcue": "Scroll — the room below",
+        "ticker.1": "Wood-fired since 2016",
+        "ticker.2": "Forty-two seats",
+        "ticker.3": "Oak & almond coals",
+        "ticker.4": "No gas in the kitchen",
+        "ticker.5": "Whole animals, whole fish",
+        "ticker.6": "Cellar of 340 bottles",
+        "ticker.7": "Open Tuesday to Sunday",
+        "ticker.8": "Walk-ins at the counter",
+        "top.span.1": "Everything you eat",
+        "top.span.2": "has met the fire."
+      }
+    },
+    "story": {
+      "label": "Our story",
+      "slots": [
+        {
+          "id": "story.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for story.eyebrow"
+        },
+        {
+          "id": "story.title",
+          "kind": "text",
+          "description": "Author-marked content for story.title"
+        },
+        {
+          "id": "story.note",
+          "kind": "text",
+          "description": "Author-marked content for story.note"
+        },
+        {
+          "id": "story.body.1",
+          "kind": "text",
+          "description": "Author-marked content for story.body.1"
+        },
+        {
+          "id": "story.body.2",
+          "kind": "text",
+          "description": "Author-marked content for story.body.2"
+        },
+        {
+          "id": "story.pull",
+          "kind": "text",
+          "description": "Author-marked content for story.pull"
+        },
+        {
+          "id": "story.body.3",
+          "kind": "text",
+          "description": "Author-marked content for story.body.3"
+        },
+        {
+          "id": "story.link",
+          "kind": "text",
+          "description": "Author-marked content for story.link"
+        },
+        {
+          "id": "story.img",
+          "kind": "image",
+          "description": "Author-marked src for story.img"
+        },
+        {
+          "id": "story.img.alt",
+          "kind": "text",
+          "description": "Alt text for the story.img image"
+        },
+        {
+          "id": "story.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for story.cap.title"
+        },
+        {
+          "id": "story.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for story.cap.meta"
+        },
+        {
+          "id": "story.figcap",
+          "kind": "text",
+          "description": "Author-marked content for story.figcap"
+        },
+        {
+          "id": "stat.term.1",
+          "kind": "text",
+          "description": "Author-marked content for stat.term.1"
+        },
+        {
+          "id": "stat.val.1",
+          "kind": "text",
+          "description": "Author-marked content for stat.val.1"
+        },
+        {
+          "id": "stat.term.2",
+          "kind": "text",
+          "description": "Author-marked content for stat.term.2"
+        },
+        {
+          "id": "stat.val.2",
+          "kind": "text",
+          "description": "Author-marked content for stat.val.2"
+        },
+        {
+          "id": "stat.unit.2",
+          "kind": "text",
+          "description": "Author-marked content for stat.unit.2"
+        },
+        {
+          "id": "stat.term.3",
+          "kind": "text",
+          "description": "Author-marked content for stat.term.3"
+        },
+        {
+          "id": "stat.val.3",
+          "kind": "text",
+          "description": "Author-marked content for stat.val.3"
+        },
+        {
+          "id": "stat.unit.3",
+          "kind": "text",
+          "description": "Author-marked content for stat.unit.3"
+        },
+        {
+          "id": "stat.term.4",
+          "kind": "text",
+          "description": "Author-marked content for stat.term.4"
+        },
+        {
+          "id": "stat.val.4",
+          "kind": "text",
+          "description": "Author-marked content for stat.val.4"
+        }
+      ],
+      "defaults": {
+        "story.eyebrow": "The fire",
+        "story.title": "It has not gone out since March 2016",
+        "story.note": "Emberwell lives in the old Vance Street foundry. We kept the flue, the brick, and the habit of keeping something burning.",
+        "story.body.1": "There is one hearth. It is six metres long, built from firebrick salvaged when the foundry came down, and it is the only heat source in the kitchen — no gas rings, no induction, no ovens. Everything you are served has sat over coals, beside them, or buried in the ash beneath.",
+        "story.body.2": "That constraint decides the menu more than we do. Cooking over live fire means working with what holds up to it: whole fish that can be turned in a basket, cuts with enough fat to baste themselves, vegetables sweet enough to take char. The market decides the rest. We write the menu at four, print it at five, and occasionally cross things off it by nine.",
+        "story.pull": "Fire is not a technique here. It is the whole argument.",
+        "story.body.3": "We buy from eleven growers and two boats. We break down whole animals in-house and use them across the week, which is why the menu changes on Wednesdays and why the thing you loved last month may not be back until next season. We think that is a fair trade.",
+        "story.link": "Read the current menu",
+        "story.img": "",
+        "story.img.alt": "The six-metre hearth at , banked with oak coals",
+        "story.cap.title": "The hearth, banked for service",
+        "story.cap.meta": "16:00",
+        "story.figcap": "Six metres of firebrick. Eleven hours of coals.",
+        "stat.term.1": "Seats in the room",
+        "stat.val.1": "42",
+        "stat.term.2": "Length of the hearth",
+        "stat.val.2": "6",
+        "stat.unit.2": "m",
+        "stat.term.3": "The coals burn daily",
+        "stat.val.3": "11",
+        "stat.unit.3": "hr",
+        "stat.term.4": "Bottles in the cellar",
+        "stat.val.4": "340"
+      }
+    },
+    "menu": {
+      "label": "Menu",
+      "slots": [
+        {
+          "id": "menu.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for menu.eyebrow"
+        },
+        {
+          "id": "menu.title",
+          "kind": "text",
+          "description": "Author-marked content for menu.title"
+        },
+        {
+          "id": "menu.note",
+          "kind": "text",
+          "description": "Author-marked content for menu.note"
+        },
+        {
+          "id": "menu.tab.1",
+          "kind": "text",
+          "description": "Author-marked content for menu.tab.1"
+        },
+        {
+          "id": "menu.tab.2",
+          "kind": "text",
+          "description": "Author-marked content for menu.tab.2"
+        },
+        {
+          "id": "menu.tab.3",
+          "kind": "text",
+          "description": "Author-marked content for menu.tab.3"
+        },
+        {
+          "id": "menu.tab.4",
+          "kind": "text",
+          "description": "Author-marked content for menu.tab.4"
+        },
+        {
+          "id": "menu.fire.1.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.1.img"
+        },
+        {
+          "id": "menu.fire.1.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.1.name"
+        },
+        {
+          "id": "menu.fire.1.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.1.price"
+        },
+        {
+          "id": "menu.fire.1.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.1.desc"
+        },
+        {
+          "id": "menu.fire.2.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.2.img"
+        },
+        {
+          "id": "menu.fire.2.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.2.name"
+        },
+        {
+          "id": "menu.fire.2.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.2.price"
+        },
+        {
+          "id": "menu.fire.2.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.2.desc"
+        },
+        {
+          "id": "menu.fire.3.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.3.img"
+        },
+        {
+          "id": "menu.fire.3.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.3.name"
+        },
+        {
+          "id": "menu.fire.3.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.3.price"
+        },
+        {
+          "id": "menu.fire.3.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.3.desc"
+        },
+        {
+          "id": "menu.fire.4.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.4.img"
+        },
+        {
+          "id": "menu.fire.4.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.4.name"
+        },
+        {
+          "id": "menu.fire.4.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.4.price"
+        },
+        {
+          "id": "menu.fire.4.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.4.desc"
+        },
+        {
+          "id": "menu.fire.5.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.5.img"
+        },
+        {
+          "id": "menu.fire.5.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.5.name"
+        },
+        {
+          "id": "menu.fire.5.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.5.price"
+        },
+        {
+          "id": "menu.fire.5.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.5.desc"
+        },
+        {
+          "id": "menu.fire.6.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.fire.6.img"
+        },
+        {
+          "id": "menu.fire.6.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.6.name"
+        },
+        {
+          "id": "menu.fire.6.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.6.price"
+        },
+        {
+          "id": "menu.fire.6.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.fire.6.desc"
+        },
+        {
+          "id": "menu.raw.1.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.raw.1.img"
+        },
+        {
+          "id": "menu.raw.1.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.1.name"
+        },
+        {
+          "id": "menu.raw.1.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.1.price"
+        },
+        {
+          "id": "menu.raw.1.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.1.desc"
+        },
+        {
+          "id": "menu.raw.2.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.raw.2.img"
+        },
+        {
+          "id": "menu.raw.2.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.2.name"
+        },
+        {
+          "id": "menu.raw.2.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.2.price"
+        },
+        {
+          "id": "menu.raw.2.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.2.desc"
+        },
+        {
+          "id": "menu.raw.3.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.raw.3.img"
+        },
+        {
+          "id": "menu.raw.3.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.3.name"
+        },
+        {
+          "id": "menu.raw.3.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.3.price"
+        },
+        {
+          "id": "menu.raw.3.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.3.desc"
+        },
+        {
+          "id": "menu.raw.4.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.raw.4.img"
+        },
+        {
+          "id": "menu.raw.4.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.4.name"
+        },
+        {
+          "id": "menu.raw.4.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.4.price"
+        },
+        {
+          "id": "menu.raw.4.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.4.desc"
+        },
+        {
+          "id": "menu.raw.5.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.raw.5.img"
+        },
+        {
+          "id": "menu.raw.5.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.5.name"
+        },
+        {
+          "id": "menu.raw.5.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.5.price"
+        },
+        {
+          "id": "menu.raw.5.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.raw.5.desc"
+        },
+        {
+          "id": "menu.cellar.1.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.1.img"
+        },
+        {
+          "id": "menu.cellar.1.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.1.name"
+        },
+        {
+          "id": "menu.cellar.1.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.1.price"
+        },
+        {
+          "id": "menu.cellar.1.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.1.desc"
+        },
+        {
+          "id": "menu.cellar.2.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.2.img"
+        },
+        {
+          "id": "menu.cellar.2.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.2.name"
+        },
+        {
+          "id": "menu.cellar.2.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.2.price"
+        },
+        {
+          "id": "menu.cellar.2.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.2.desc"
+        },
+        {
+          "id": "menu.cellar.3.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.3.img"
+        },
+        {
+          "id": "menu.cellar.3.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.3.name"
+        },
+        {
+          "id": "menu.cellar.3.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.3.price"
+        },
+        {
+          "id": "menu.cellar.3.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.3.desc"
+        },
+        {
+          "id": "menu.cellar.4.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.4.img"
+        },
+        {
+          "id": "menu.cellar.4.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.4.name"
+        },
+        {
+          "id": "menu.cellar.4.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.4.price"
+        },
+        {
+          "id": "menu.cellar.4.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.4.desc"
+        },
+        {
+          "id": "menu.cellar.5.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.5.img"
+        },
+        {
+          "id": "menu.cellar.5.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.5.name"
+        },
+        {
+          "id": "menu.cellar.5.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.5.price"
+        },
+        {
+          "id": "menu.cellar.5.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.5.desc"
+        },
+        {
+          "id": "menu.cellar.6.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.cellar.6.img"
+        },
+        {
+          "id": "menu.cellar.6.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.6.name"
+        },
+        {
+          "id": "menu.cellar.6.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.6.price"
+        },
+        {
+          "id": "menu.cellar.6.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.cellar.6.desc"
+        },
+        {
+          "id": "menu.sweet.1.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.sweet.1.img"
+        },
+        {
+          "id": "menu.sweet.1.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.1.name"
+        },
+        {
+          "id": "menu.sweet.1.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.1.price"
+        },
+        {
+          "id": "menu.sweet.1.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.1.desc"
+        },
+        {
+          "id": "menu.sweet.2.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.sweet.2.img"
+        },
+        {
+          "id": "menu.sweet.2.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.2.name"
+        },
+        {
+          "id": "menu.sweet.2.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.2.price"
+        },
+        {
+          "id": "menu.sweet.2.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.2.desc"
+        },
+        {
+          "id": "menu.sweet.3.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.sweet.3.img"
+        },
+        {
+          "id": "menu.sweet.3.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.3.name"
+        },
+        {
+          "id": "menu.sweet.3.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.3.price"
+        },
+        {
+          "id": "menu.sweet.3.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.3.desc"
+        },
+        {
+          "id": "menu.sweet.4.img",
+          "kind": "image",
+          "description": "Author-marked src for menu.sweet.4.img"
+        },
+        {
+          "id": "menu.sweet.4.name",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.4.name"
+        },
+        {
+          "id": "menu.sweet.4.price",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.4.price"
+        },
+        {
+          "id": "menu.sweet.4.desc",
+          "kind": "text",
+          "description": "Author-marked content for menu.sweet.4.desc"
+        },
+        {
+          "id": "menu.foot.note",
+          "kind": "text",
+          "description": "Author-marked content for menu.foot.note"
+        },
+        {
+          "id": "menu.foot.cta",
+          "kind": "text",
+          "description": "Author-marked content for menu.foot.cta"
+        },
+        {
+          "id": "setmenu.title",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.title"
+        },
+        {
+          "id": "setmenu.note",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.note"
+        },
+        {
+          "id": "setmenu.meta.1",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.meta.1"
+        },
+        {
+          "id": "setmenu.meta.2",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.meta.2"
+        },
+        {
+          "id": "setmenu.meta.3",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.meta.3"
+        },
+        {
+          "id": "setmenu.meta.4",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.meta.4"
+        },
+        {
+          "id": "setmenu.cta",
+          "kind": "text",
+          "description": "Author-marked content for setmenu.cta"
+        },
+        {
+          "id": "menu.li.1",
+          "kind": "text",
+          "description": "Body copy for menu.li.1"
+        },
+        {
+          "id": "menu.li.2",
+          "kind": "text",
+          "description": "Body copy for menu.li.2"
+        },
+        {
+          "id": "menu.li.3",
+          "kind": "text",
+          "description": "Body copy for menu.li.3"
+        },
+        {
+          "id": "menu.li.4",
+          "kind": "text",
+          "description": "Body copy for menu.li.4"
+        },
+        {
+          "id": "menu.li.5",
+          "kind": "text",
+          "description": "Body copy for menu.li.5"
+        },
+        {
+          "id": "menu.li.6",
+          "kind": "text",
+          "description": "Body copy for menu.li.6"
+        },
+        {
+          "id": "menu.li.7",
+          "kind": "text",
+          "description": "Body copy for menu.li.7"
+        },
+        {
+          "id": "menu.li.8",
+          "kind": "text",
+          "description": "Body copy for menu.li.8"
+        },
+        {
+          "id": "menu.li.9",
+          "kind": "text",
+          "description": "Body copy for menu.li.9"
+        },
+        {
+          "id": "menu.li.10",
+          "kind": "text",
+          "description": "Body copy for menu.li.10"
+        },
+        {
+          "id": "menu.li.11",
+          "kind": "text",
+          "description": "Body copy for menu.li.11"
+        },
+        {
+          "id": "menu.li.12",
+          "kind": "text",
+          "description": "Body copy for menu.li.12"
+        },
+        {
+          "id": "menu.li.13",
+          "kind": "text",
+          "description": "Body copy for menu.li.13"
+        },
+        {
+          "id": "menu.li.14",
+          "kind": "text",
+          "description": "Body copy for menu.li.14"
+        },
+        {
+          "id": "menu.li.15",
+          "kind": "text",
+          "description": "Body copy for menu.li.15"
+        },
+        {
+          "id": "menu.li.16",
+          "kind": "text",
+          "description": "Body copy for menu.li.16"
+        },
+        {
+          "id": "menu.li.17",
+          "kind": "text",
+          "description": "Body copy for menu.li.17"
+        },
+        {
+          "id": "menu.li.18",
+          "kind": "text",
+          "description": "Body copy for menu.li.18"
+        }
+      ],
+      "defaults": {
+        "menu.eyebrow": "The pass",
+        "menu.title": "Written at four, printed at five",
+        "menu.note": "This is the current card. It changes on Wednesdays and whenever the boats have a better idea. Prices exclude service.",
+        "menu.tab.1": "From the fire",
+        "menu.tab.2": "Raw & cured",
+        "menu.tab.3": "The cellar",
+        "menu.tab.4": "Sweet",
+        "menu.fire.1.img": "",
+        "menu.fire.1.name": "Hearth bread, cultured butter",
+        "menu.fire.1.price": "9",
+        "menu.fire.1.desc": "Baked directly on the firebrick each afternoon. Butter churned here, salted with ash.",
+        "menu.fire.2.img": "",
+        "menu.fire.2.name": "Leeks in ash",
+        "menu.fire.2.price": "22",
+        "menu.fire.2.desc": "Buried whole in the embers until collapsing. Hazelnut, aged sheep's cheese, burnt honey.",
+        "menu.fire.3.img": "",
+        "menu.fire.3.name": "Octopus, smoked paprika",
+        "menu.fire.3.price": "34",
+        "menu.fire.3.desc": "Braised, then hung close to the coals to blister. Potato cooked in its own liquor.",
+        "menu.fire.4.img": "",
+        "menu.fire.4.name": "Half chicken, garlic & vinegar",
+        "menu.fire.4.price": "38",
+        "menu.fire.4.desc": "Brined two days, turned in a basket for forty minutes, finished with the pan juices.",
+        "menu.fire.5.img": "",
+        "menu.fire.5.name": "Whole turbot, fennel, burnt lemon",
+        "menu.fire.5.price": "68",
+        "menu.fire.5.desc": "Line-caught, carved at the pass. Enough for two who are serious about it.",
+        "menu.fire.6.img": "",
+        "menu.fire.6.name": "Aged rib, bone marrow butter",
+        "menu.fire.6.price": "94",
+        "menu.fire.6.desc": "Sixty days on the bone, rested twenty minutes, sliced thick. Ask for the fat cap.",
+        "menu.raw.1.img": "",
+        "menu.raw.1.name": "Oysters, mignonette, ice",
+        "menu.raw.1.price": "4.5 ea",
+        "menu.raw.1.desc": "Two beds, shucked to order. The board tells you which is which today.",
+        "menu.raw.2.img": "",
+        "menu.raw.2.name": "Tomato, basil stem, sea salt",
+        "menu.raw.2.price": "18",
+        "menu.raw.2.desc": "Three varieties from Hallow Farm, dressed only in oil pressed this year.",
+        "menu.raw.3.img": "",
+        "menu.raw.3.name": "Cured trout, buttermilk, dill",
+        "menu.raw.3.price": "21",
+        "menu.raw.3.desc": "Cured six days in salt and juniper smoke drawn off the hearth flue.",
+        "menu.raw.4.img": "",
+        "menu.raw.4.name": "Sea bream, green almond, oil",
+        "menu.raw.4.price": "24",
+        "menu.raw.4.desc": "Sliced thin, dressed at the counter. Only while the almonds are still soft.",
+        "menu.raw.5.img": "",
+        "menu.raw.5.name": "Hand-cut beef, egg yolk, capers",
+        "menu.raw.5.price": "26",
+        "menu.raw.5.desc": "From the same animals we age for the rib. Cut to order, never before.",
+        "menu.cellar.1.img": "",
+        "menu.cellar.1.name": "Skin-contact Rkatsiteli",
+        "menu.cellar.1.price": "14 / 62",
+        "menu.cellar.1.desc": "Kakheti, Georgia. Eight days on skins in qvevri. Tannic enough to stand up to smoke.",
+        "menu.cellar.2.img": "",
+        "menu.cellar.2.name": "Etna Rosso",
+        "menu.cellar.2.price": "16 / 74",
+        "menu.cellar.2.desc": "Nerello Mascalese from volcanic sand. The house pour with anything off the coals.",
+        "menu.cellar.3.img": "",
+        "menu.cellar.3.name": "Sidra natural, unfiltered",
+        "menu.cellar.3.price": "11 / 48",
+        "menu.cellar.3.desc": "Asturias. Poured long from height, as it should be. Ask and we will do it properly.",
+        "menu.cellar.4.img": "",
+        "menu.cellar.4.name": "Smoked negroni",
+        "menu.cellar.4.price": "16",
+        "menu.cellar.4.desc": "Stirred over a charred oak stave. Takes four minutes; worth the wait.",
+        "menu.cellar.5.img": "",
+        "menu.cellar.5.name": "Verjus & soda",
+        "menu.cellar.5.price": "8",
+        "menu.cellar.5.desc": "Pressed from unripe grapes, salted, lengthened. Our best non-alcoholic pour.",
+        "menu.cellar.6.img": "",
+        "menu.cellar.6.name": "Coffee, roasted in-house",
+        "menu.cellar.6.price": "4.5",
+        "menu.cellar.6.desc": "Roasted over the same coals on Monday mornings, when the room is empty.",
+        "menu.sweet.1.img": "",
+        "menu.sweet.1.name": "Burnt honey tart",
+        "menu.sweet.1.price": "14",
+        "menu.sweet.1.desc": "Honey taken just past caramel, set loose, crème fraîche to cut it.",
+        "menu.sweet.2.img": "",
+        "menu.sweet.2.name": "Pear roasted in the embers",
+        "menu.sweet.2.price": "13",
+        "menu.sweet.2.desc": "Walnut, sherry, a spoon of the syrup it cooked in. Twenty minutes — order it early.",
+        "menu.sweet.3.img": "",
+        "menu.sweet.3.name": "Chocolate, olive oil, salt",
+        "menu.sweet.3.price": "12",
+        "menu.sweet.3.desc": "Three ingredients, nothing hidden. The oil is the same one we cook with.",
+        "menu.sweet.4.img": "",
+        "menu.sweet.4.name": "Three cheeses, quince",
+        "menu.sweet.4.price": "18",
+        "menu.sweet.4.desc": "Kept at room temperature, never cold. The board changes every fortnight.",
+        "menu.foot.note": "Prices in local currency, service not included. Tell us about allergies when you book and again when you sit — the kitchen works over open flame and shares boards, so we will be straight with you about what we can and cannot promise.",
+        "menu.foot.cta": "Book a table",
+        "setmenu.title": "The whole hearth",
+        "setmenu.note": "A set menu for the full table — everything we are proudest of that week, brought out in the order the fire is ready for it. Wine pairing optional, and worth it.",
+        "setmenu.meta.1": "85 per person",
+        "setmenu.meta.2": "Whole table only",
+        "setmenu.meta.3": "Pairing +45",
+        "setmenu.meta.4": "Approx. 2 hrs",
+        "setmenu.cta": "Reserve the set menu",
+        "menu.li.1": "Veg",
+        "menu.li.2": "Veg",
+        "menu.li.3": "Signature",
+        "menu.li.4": "For two",
+        "menu.li.5": "Signature",
+        "menu.li.6": "For two",
+        "menu.li.7": "Vegan",
+        "menu.li.8": "Seasonal",
+        "menu.li.9": "Glass / bottle",
+        "menu.li.10": "Glass / bottle",
+        "menu.li.11": "Glass / bottle",
+        "menu.li.12": "Signature",
+        "menu.li.13": "No alcohol",
+        "menu.li.14": "Veg",
+        "menu.li.15": "Veg",
+        "menu.li.16": "20 min",
+        "menu.li.17": "Vegan",
+        "menu.li.18": "Veg"
+      }
+    },
+    "signatures": {
+      "label": "Signature dishes",
+      "slots": [
+        {
+          "id": "sig.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for sig.eyebrow"
+        },
+        {
+          "id": "sig.title",
+          "kind": "text",
+          "description": "Author-marked content for sig.title"
+        },
+        {
+          "id": "sig.1.img",
+          "kind": "image",
+          "description": "Author-marked src for sig.1.img"
+        },
+        {
+          "id": "sig.1.img.alt",
+          "kind": "text",
+          "description": "Alt text for the sig.1.img image"
+        },
+        {
+          "id": "sig.1.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for sig.1.cap.title"
+        },
+        {
+          "id": "sig.1.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for sig.1.cap.meta"
+        },
+        {
+          "id": "sig.1.name",
+          "kind": "text",
+          "description": "Author-marked content for sig.1.name"
+        },
+        {
+          "id": "sig.1.price",
+          "kind": "text",
+          "description": "Author-marked content for sig.1.price"
+        },
+        {
+          "id": "sig.1.desc",
+          "kind": "text",
+          "description": "Author-marked content for sig.1.desc"
+        },
+        {
+          "id": "sig.2.img",
+          "kind": "image",
+          "description": "Author-marked src for sig.2.img"
+        },
+        {
+          "id": "sig.2.img.alt",
+          "kind": "text",
+          "description": "Alt text for the sig.2.img image"
+        },
+        {
+          "id": "sig.2.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for sig.2.cap.title"
+        },
+        {
+          "id": "sig.2.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for sig.2.cap.meta"
+        },
+        {
+          "id": "sig.2.name",
+          "kind": "text",
+          "description": "Author-marked content for sig.2.name"
+        },
+        {
+          "id": "sig.2.price",
+          "kind": "text",
+          "description": "Author-marked content for sig.2.price"
+        },
+        {
+          "id": "sig.2.desc",
+          "kind": "text",
+          "description": "Author-marked content for sig.2.desc"
+        },
+        {
+          "id": "sig.3.img",
+          "kind": "image",
+          "description": "Author-marked src for sig.3.img"
+        },
+        {
+          "id": "sig.3.img.alt",
+          "kind": "text",
+          "description": "Alt text for the sig.3.img image"
+        },
+        {
+          "id": "sig.3.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for sig.3.cap.title"
+        },
+        {
+          "id": "sig.3.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for sig.3.cap.meta"
+        },
+        {
+          "id": "sig.3.name",
+          "kind": "text",
+          "description": "Author-marked content for sig.3.name"
+        },
+        {
+          "id": "sig.3.price",
+          "kind": "text",
+          "description": "Author-marked content for sig.3.price"
+        },
+        {
+          "id": "sig.3.desc",
+          "kind": "text",
+          "description": "Author-marked content for sig.3.desc"
+        },
+        {
+          "id": "stripe.img",
+          "kind": "image",
+          "description": "Author-marked src for stripe.img"
+        },
+        {
+          "id": "stripe.img.alt",
+          "kind": "text",
+          "description": "Alt text for the stripe.img image"
+        },
+        {
+          "id": "stripe.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for stripe.eyebrow"
+        },
+        {
+          "id": "stripe.line.1",
+          "kind": "text",
+          "description": "Author-marked content for stripe.line.1"
+        },
+        {
+          "id": "stripe.line.2",
+          "kind": "text",
+          "description": "Author-marked content for stripe.line.2"
+        }
+      ],
+      "defaults": {
+        "sig.eyebrow": "Three we would order",
+        "sig.title": "If you only come once",
+        "sig.1.img": "",
+        "sig.1.img.alt": "Whole turbot in a fish basket over oak coals",
+        "sig.1.cap.title": "Turbot, in the basket",
+        "sig.1.cap.meta": "Fire",
+        "sig.1.name": "Whole turbot",
+        "sig.1.price": "68",
+        "sig.1.desc": "Turned by hand for eleven minutes. Fennel, burnt lemon, and the juices caught underneath.",
+        "sig.2.img": "",
+        "sig.2.img.alt": "Sixty-day aged beef rib resting beside the coals",
+        "sig.2.cap.title": "Rib, sixty days on the bone",
+        "sig.2.cap.meta": "Fire",
+        "sig.2.name": "Aged rib",
+        "sig.2.price": "94",
+        "sig.2.desc": "Dry-aged in-house, cooked far from the flame then pushed close at the end. Marrow butter.",
+        "sig.3.img": "",
+        "sig.3.img.alt": "Leeks buried in ash, split open and dressed",
+        "sig.3.cap.title": "Leeks, buried in ash",
+        "sig.3.cap.meta": "Veg",
+        "sig.3.name": "Leeks in ash",
+        "sig.3.price": "22",
+        "sig.3.desc": "The dish that convinced us the vegetables belonged in the fire, not beside it.",
+        "stripe.img": "",
+        "stripe.img.alt": "Coals raked flat along the length of the hearth",
+        "stripe.eyebrow": "No gas. No ovens.",
+        "stripe.line.1": "Six metres of fire,",
+        "stripe.line.2": "eleven hours a day."
+      }
+    },
+    "chef": {
+      "label": "Meet the chef",
+      "slots": [
+        {
+          "id": "chef.img",
+          "kind": "image",
+          "description": "Author-marked src for chef.img"
+        },
+        {
+          "id": "chef.img.alt",
+          "kind": "text",
+          "description": "Alt text for the chef.img image"
+        },
+        {
+          "id": "chef.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for chef.cap.title"
+        },
+        {
+          "id": "chef.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for chef.cap.meta"
+        },
+        {
+          "id": "chef.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for chef.eyebrow"
+        },
+        {
+          "id": "chef.quote",
+          "kind": "text",
+          "description": "Author-marked content for chef.quote"
+        },
+        {
+          "id": "chef.name",
+          "kind": "text",
+          "description": "Author-marked content for chef.name"
+        },
+        {
+          "id": "chef.role",
+          "kind": "text",
+          "description": "Author-marked content for chef.role"
+        },
+        {
+          "id": "chef.body",
+          "kind": "text",
+          "description": "Author-marked content for chef.body"
+        },
+        {
+          "id": "chef.cred.1.year",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.1.year"
+        },
+        {
+          "id": "chef.cred.1.text",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.1.text"
+        },
+        {
+          "id": "chef.cred.2.year",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.2.year"
+        },
+        {
+          "id": "chef.cred.2.text",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.2.text"
+        },
+        {
+          "id": "chef.cred.3.year",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.3.year"
+        },
+        {
+          "id": "chef.cred.3.text",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.3.text"
+        },
+        {
+          "id": "chef.cred.4.year",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.4.year"
+        },
+        {
+          "id": "chef.cred.4.text",
+          "kind": "text",
+          "description": "Author-marked content for chef.cred.4.text"
+        }
+      ],
+      "defaults": {
+        "chef.img": "",
+        "chef.img.alt": "Ines Marchetti at the pass",
+        "chef.cap.title": "Ines Marchetti",
+        "chef.cap.meta": "Head chef",
+        "chef.eyebrow": "The kitchen",
+        "chef.quote": "\"You cannot turn fire down. You can only move things closer to it, or further away. Every cook here learns to think in distance rather than temperature.\"",
+        "chef.name": "Ines Marchetti",
+        "chef.role": "Head chef & co-owner",
+        "chef.body": "Ines opened Emberwell with her brother Tomas after eight years cooking over wood in the Basque country and one very cold winter in Copenhagen. She runs a kitchen of nine, holds the pass every service, and still lights the fire herself most mornings.",
+        "chef.cred.1.year": "2016",
+        "chef.cred.1.text": "Opens Emberwell in the Vance Street foundry",
+        "chef.cred.2.year": "2019",
+        "chef.cred.2.text": "Chef of the Year, Counter Magazine",
+        "chef.cred.3.year": "2022",
+        "chef.cred.3.text": "Publishes Distance From Fire",
+        "chef.cred.4.year": "2024",
+        "chef.cred.4.text": "Sustainable Kitchen award, The Passage Review"
+      }
+    },
+    "gallery": {
+      "label": "Photo gallery",
+      "slots": [
+        {
+          "id": "gallery.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for gallery.eyebrow"
+        },
+        {
+          "id": "gallery.title",
+          "kind": "text",
+          "description": "Author-marked content for gallery.title"
+        },
+        {
+          "id": "gallery.note",
+          "kind": "text",
+          "description": "Author-marked content for gallery.note"
+        },
+        {
+          "id": "gallery.1.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.1.img"
+        },
+        {
+          "id": "gallery.1.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.1.img image"
+        },
+        {
+          "id": "gallery.1.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.1.cap"
+        },
+        {
+          "id": "gallery.2.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.2.img"
+        },
+        {
+          "id": "gallery.2.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.2.img image"
+        },
+        {
+          "id": "gallery.2.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.2.cap"
+        },
+        {
+          "id": "gallery.3.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.3.img"
+        },
+        {
+          "id": "gallery.3.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.3.img image"
+        },
+        {
+          "id": "gallery.3.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.3.cap"
+        },
+        {
+          "id": "gallery.4.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.4.img"
+        },
+        {
+          "id": "gallery.4.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.4.img image"
+        },
+        {
+          "id": "gallery.4.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.4.cap"
+        },
+        {
+          "id": "gallery.5.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.5.img"
+        },
+        {
+          "id": "gallery.5.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.5.img image"
+        },
+        {
+          "id": "gallery.5.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.5.cap"
+        },
+        {
+          "id": "gallery.6.img",
+          "kind": "image",
+          "description": "Author-marked src for gallery.6.img"
+        },
+        {
+          "id": "gallery.6.img.alt",
+          "kind": "text",
+          "description": "Alt text for the gallery.6.img image"
+        },
+        {
+          "id": "gallery.6.cap",
+          "kind": "text",
+          "description": "Author-marked content for gallery.6.cap"
+        }
+      ],
+      "defaults": {
+        "gallery.eyebrow": "The room",
+        "gallery.title": "Brick, smoke, and forty-two chairs",
+        "gallery.note": "The counter seats eleven and faces the fire directly. It is the best seat in the house and we will not pretend otherwise.",
+        "gallery.1.img": "",
+        "gallery.1.img.alt": "The counter facing the open hearth",
+        "gallery.1.cap": "The counter, eleven seats",
+        "gallery.2.img": "",
+        "gallery.2.img.alt": "Salvaged firebrick wall in the dining room",
+        "gallery.2.cap": "Salvaged firebrick",
+        "gallery.3.img": "",
+        "gallery.3.img.alt": "Coals raked flat before service",
+        "gallery.3.cap": "Coals raked flat",
+        "gallery.4.img": "",
+        "gallery.4.img.alt": "The dining room at dusk",
+        "gallery.4.cap": "The room at dusk",
+        "gallery.5.img": "",
+        "gallery.5.img.alt": "The cellar stair",
+        "gallery.5.cap": "Down to the cellar",
+        "gallery.6.img": "",
+        "gallery.6.img.alt": "Woodpile stacked by the service door",
+        "gallery.6.cap": "Tuesday's delivery"
+      }
+    },
+    "press": {
+      "label": "In the press",
+      "slots": [
+        {
+          "id": "press.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for press.eyebrow"
+        },
+        {
+          "id": "press.title",
+          "kind": "text",
+          "description": "Author-marked content for press.title"
+        },
+        {
+          "id": "press.1.quote",
+          "kind": "text",
+          "description": "Author-marked content for press.1.quote"
+        },
+        {
+          "id": "press.1.source",
+          "kind": "text",
+          "description": "Author-marked content for press.1.source"
+        },
+        {
+          "id": "press.2.quote",
+          "kind": "text",
+          "description": "Author-marked content for press.2.quote"
+        },
+        {
+          "id": "press.2.source",
+          "kind": "text",
+          "description": "Author-marked content for press.2.source"
+        },
+        {
+          "id": "press.3.quote",
+          "kind": "text",
+          "description": "Author-marked content for press.3.quote"
+        },
+        {
+          "id": "press.3.source",
+          "kind": "text",
+          "description": "Author-marked content for press.3.source"
+        }
+      ],
+      "defaults": {
+        "press.eyebrow": "Said elsewhere",
+        "press.title": "What the room sounds like from outside",
+        "press.1.quote": "A kitchen with one idea and the discipline to keep it. The turbot alone justifies the trip across town.",
+        "press.1.source": "The Passage Review — 2025",
+        "press.2.quote": "Marchetti cooks vegetables over fire better than most people cook meat over it. The leeks are not a side dish, they are the thesis.",
+        "press.2.source": "Counter Magazine — 2024",
+        "press.3.quote": "Loud, warm, and slightly too hot near the pass — which is exactly where you want to sit.",
+        "press.3.source": "Nightshade Guide — 2025"
+      }
+    },
+    "private": {
+      "label": "Private dining",
+      "slots": [
+        {
+          "id": "private.img",
+          "kind": "image",
+          "description": "Author-marked src for private.img"
+        },
+        {
+          "id": "private.img.alt",
+          "kind": "text",
+          "description": "Alt text for the private.img image"
+        },
+        {
+          "id": "private.cap.title",
+          "kind": "text",
+          "description": "Author-marked content for private.cap.title"
+        },
+        {
+          "id": "private.cap.meta",
+          "kind": "text",
+          "description": "Author-marked content for private.cap.meta"
+        },
+        {
+          "id": "private.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for private.eyebrow"
+        },
+        {
+          "id": "private.title",
+          "kind": "text",
+          "description": "Author-marked content for private.title"
+        },
+        {
+          "id": "private.note",
+          "kind": "text",
+          "description": "Author-marked content for private.note"
+        },
+        {
+          "id": "private.row.1.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.1.dt"
+        },
+        {
+          "id": "private.row.1.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.1.dd"
+        },
+        {
+          "id": "private.row.2.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.2.dt"
+        },
+        {
+          "id": "private.row.2.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.2.dd"
+        },
+        {
+          "id": "private.row.3.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.3.dt"
+        },
+        {
+          "id": "private.row.3.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.3.dd"
+        },
+        {
+          "id": "private.row.4.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.4.dt"
+        },
+        {
+          "id": "private.row.4.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.4.dd"
+        },
+        {
+          "id": "private.row.5.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.5.dt"
+        },
+        {
+          "id": "private.row.5.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.5.dd"
+        },
+        {
+          "id": "private.row.6.dt",
+          "kind": "text",
+          "description": "Author-marked content for private.row.6.dt"
+        },
+        {
+          "id": "private.row.6.dd",
+          "kind": "text",
+          "description": "Author-marked content for private.row.6.dd"
+        },
+        {
+          "id": "private.cta.1",
+          "kind": "text",
+          "description": "Author-marked content for private.cta.1"
+        },
+        {
+          "id": "private.cta.2",
+          "kind": "text",
+          "description": "Author-marked content for private.cta.2"
+        }
+      ],
+      "defaults": {
+        "private.img": "",
+        "private.img.alt": "The Coal Room private dining space",
+        "private.cap.title": "The Coal Room",
+        "private.cap.meta": "Seats 14",
+        "private.eyebrow": "Private & events",
+        "private.title": "The Coal Room",
+        "private.note": "The foundry's old fuel store, one floor down, with its own hearth and its own door to the street. Fourteen at one table, or twenty standing.",
+        "private.row.1.dt": "Seated capacity",
+        "private.row.1.dd": "14 at one table",
+        "private.row.2.dt": "Standing capacity",
+        "private.row.2.dd": "20",
+        "private.row.3.dt": "Menu",
+        "private.row.3.dd": "Set menu only, from 85pp",
+        "private.row.4.dt": "Minimum spend",
+        "private.row.4.dd": "1,600 Fri & Sat · 1,100 otherwise",
+        "private.row.5.dt": "Includes",
+        "private.row.5.dd": "Own hearth, sound system, street entrance",
+        "private.row.6.dt": "Notice",
+        "private.row.6.dd": "Two weeks preferred",
+        "private.cta.1": "Enquire about the Coal Room",
+        "private.cta.2": "events@emberwell.example"
+      }
+    },
+    "reserve": {
+      "label": "Reservation form",
+      "slots": [
+        {
+          "id": "reserve.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for reserve.eyebrow"
+        },
+        {
+          "id": "reserve.title",
+          "kind": "text",
+          "description": "Author-marked content for reserve.title"
+        },
+        {
+          "id": "reserve.note",
+          "kind": "text",
+          "description": "Author-marked content for reserve.note"
+        },
+        {
+          "id": "seating.legend",
+          "kind": "text",
+          "description": "Author-marked content for seating.legend"
+        },
+        {
+          "id": "seating.1.name",
+          "kind": "text",
+          "description": "Author-marked content for seating.1.name"
+        },
+        {
+          "id": "seating.1.hint",
+          "kind": "text",
+          "description": "Author-marked content for seating.1.hint"
+        },
+        {
+          "id": "seating.2.name",
+          "kind": "text",
+          "description": "Author-marked content for seating.2.name"
+        },
+        {
+          "id": "seating.2.hint",
+          "kind": "text",
+          "description": "Author-marked content for seating.2.hint"
+        },
+        {
+          "id": "seating.3.name",
+          "kind": "text",
+          "description": "Author-marked content for seating.3.name"
+        },
+        {
+          "id": "seating.3.hint",
+          "kind": "text",
+          "description": "Author-marked content for seating.3.hint"
+        },
+        {
+          "id": "reserve.consent",
+          "kind": "text",
+          "description": "Author-marked content for reserve.consent"
+        },
+        {
+          "id": "reserve.submit",
+          "kind": "text",
+          "description": "Author-marked content for reserve.submit"
+        },
+        {
+          "id": "reserve.smallprint",
+          "kind": "text",
+          "description": "Author-marked content for reserve.smallprint"
+        },
+        {
+          "id": "reserve.success.title",
+          "kind": "text",
+          "description": "Author-marked content for reserve.success.title"
+        },
+        {
+          "id": "reserve.success.note",
+          "kind": "text",
+          "description": "Author-marked content for reserve.success.note"
+        },
+        {
+          "id": "reserve.success.reset",
+          "kind": "text",
+          "description": "Author-marked content for reserve.success.reset"
+        },
+        {
+          "id": "hours.title",
+          "kind": "text",
+          "description": "Author-marked content for hours.title"
+        },
+        {
+          "id": "hours.1.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.1.day"
+        },
+        {
+          "id": "hours.1.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.1.time"
+        },
+        {
+          "id": "hours.2.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.2.day"
+        },
+        {
+          "id": "hours.2.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.2.time"
+        },
+        {
+          "id": "hours.3.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.3.day"
+        },
+        {
+          "id": "hours.3.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.3.time"
+        },
+        {
+          "id": "hours.4.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.4.day"
+        },
+        {
+          "id": "hours.4.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.4.time"
+        },
+        {
+          "id": "hours.5.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.5.day"
+        },
+        {
+          "id": "hours.5.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.5.time"
+        },
+        {
+          "id": "hours.6.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.6.day"
+        },
+        {
+          "id": "hours.6.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.6.time"
+        },
+        {
+          "id": "hours.7.day",
+          "kind": "text",
+          "description": "Author-marked content for hours.7.day"
+        },
+        {
+          "id": "hours.7.time",
+          "kind": "text",
+          "description": "Author-marked content for hours.7.time"
+        },
+        {
+          "id": "policy.title",
+          "kind": "text",
+          "description": "Author-marked content for policy.title"
+        },
+        {
+          "id": "policy.body",
+          "kind": "text",
+          "description": "Author-marked content for policy.body"
+        },
+        {
+          "id": "larger.title",
+          "kind": "text",
+          "description": "Author-marked content for larger.title"
+        },
+        {
+          "id": "larger.body",
+          "kind": "text",
+          "description": "Author-marked content for larger.body"
+        },
+        {
+          "id": "gift.title",
+          "kind": "text",
+          "description": "Author-marked content for gift.title"
+        },
+        {
+          "id": "gift.body",
+          "kind": "text",
+          "description": "Author-marked content for gift.body"
+        },
+        {
+          "id": "gift.link",
+          "kind": "text",
+          "description": "Author-marked content for gift.link"
+        },
+        {
+          "id": "reserve.p.1",
+          "kind": "text",
+          "description": "Body copy for reserve.p.1"
+        },
+        {
+          "id": "reserve.label.1",
+          "kind": "text",
+          "description": "Body copy for reserve.label.1"
+        },
+        {
+          "id": "reserve.label.2",
+          "kind": "text",
+          "description": "Body copy for reserve.label.2"
+        },
+        {
+          "id": "reserve.option.1",
+          "kind": "text",
+          "description": "Body copy for reserve.option.1"
+        },
+        {
+          "id": "reserve.label.3",
+          "kind": "text",
+          "description": "Body copy for reserve.label.3"
+        },
+        {
+          "id": "reserve.option.2",
+          "kind": "text",
+          "description": "Body copy for reserve.option.2"
+        },
+        {
+          "id": "reserve.option.3",
+          "kind": "text",
+          "description": "Body copy for reserve.option.3"
+        },
+        {
+          "id": "reserve.option.4",
+          "kind": "text",
+          "description": "Body copy for reserve.option.4"
+        },
+        {
+          "id": "reserve.option.5",
+          "kind": "text",
+          "description": "Body copy for reserve.option.5"
+        },
+        {
+          "id": "reserve.option.6",
+          "kind": "text",
+          "description": "Body copy for reserve.option.6"
+        },
+        {
+          "id": "reserve.option.7",
+          "kind": "text",
+          "description": "Body copy for reserve.option.7"
+        },
+        {
+          "id": "reserve.option.8",
+          "kind": "text",
+          "description": "Body copy for reserve.option.8"
+        },
+        {
+          "id": "reserve.option.9",
+          "kind": "text",
+          "description": "Body copy for reserve.option.9"
+        },
+        {
+          "id": "reserve.option.10",
+          "kind": "text",
+          "description": "Body copy for reserve.option.10"
+        },
+        {
+          "id": "reserve.option.11",
+          "kind": "text",
+          "description": "Body copy for reserve.option.11"
+        },
+        {
+          "id": "reserve.label.4",
+          "kind": "text",
+          "description": "Body copy for reserve.label.4"
+        },
+        {
+          "id": "reserve.label.5",
+          "kind": "text",
+          "description": "Body copy for reserve.label.5"
+        },
+        {
+          "id": "reserve.label.6",
+          "kind": "text",
+          "description": "Body copy for reserve.label.6"
+        },
+        {
+          "id": "reserve.label.7",
+          "kind": "text",
+          "description": "Body copy for reserve.label.7"
+        },
+        {
+          "id": "reserve.span.1",
+          "kind": "text",
+          "description": "Body copy for reserve.span.1"
+        },
+        {
+          "id": "reserve.option.12",
+          "kind": "text",
+          "description": "Body copy for reserve.option.12"
+        },
+        {
+          "id": "reserve.option.13",
+          "kind": "text",
+          "description": "Body copy for reserve.option.13"
+        },
+        {
+          "id": "reserve.option.14",
+          "kind": "text",
+          "description": "Body copy for reserve.option.14"
+        },
+        {
+          "id": "reserve.option.15",
+          "kind": "text",
+          "description": "Body copy for reserve.option.15"
+        },
+        {
+          "id": "reserve.option.16",
+          "kind": "text",
+          "description": "Body copy for reserve.option.16"
+        },
+        {
+          "id": "reserve.label.8",
+          "kind": "text",
+          "description": "Body copy for reserve.label.8"
+        },
+        {
+          "id": "reserve.placeholder.1",
+          "kind": "text",
+          "description": "Body copy for reserve.placeholder.1"
+        },
+        {
+          "id": "reserve.placeholder.2",
+          "kind": "text",
+          "description": "Body copy for reserve.placeholder.2"
+        },
+        {
+          "id": "reserve.placeholder.3",
+          "kind": "text",
+          "description": "Body copy for reserve.placeholder.3"
+        }
+      ],
+      "defaults": {
+        "reserve.eyebrow": "Reservations",
+        "reserve.title": "Take a table, or take the counter",
+        "reserve.note": "Tables are released thirty days ahead at 09:00. The counter keeps four seats back for walk-ins every night — arrive before seven and your odds are good.",
+        "seating.legend": "Where would you like to sit",
+        "seating.1.name": "The counter",
+        "seating.1.hint": "Facing the fire · 11 seats",
+        "seating.2.name": "Dining room",
+        "seating.2.hint": "Quieter · tables of 2–6",
+        "seating.3.name": "Coal Room",
+        "seating.3.hint": "Private · from 10 guests",
+        "reserve.consent": "Send me The Kindling, our note every other Thursday. No more than that, and easy to stop.",
+        "reserve.submit": "Request this table",
+        "reserve.smallprint": "We confirm by email within 2 hours",
+        "reserve.success.title": "Request received",
+        "reserve.success.note": "Nothing is charged now. If your table cannot be held we will offer you the nearest time we have, or the counter.",
+        "reserve.success.reset": "Make another request",
+        "hours.title": "Opening hours",
+        "hours.1.day": "Monday",
+        "hours.1.time": "Closed",
+        "hours.2.day": "Tuesday",
+        "hours.2.time": "17:30 – 23:00",
+        "hours.3.day": "Wednesday",
+        "hours.3.time": "17:30 – 23:00",
+        "hours.4.day": "Thursday",
+        "hours.4.time": "17:30 – 23:00",
+        "hours.5.day": "Friday",
+        "hours.5.time": "12:00 – 00:00",
+        "hours.6.day": "Saturday",
+        "hours.6.time": "12:00 – 00:00",
+        "hours.7.day": "Sunday",
+        "hours.7.time": "12:00 – 21:00",
+        "policy.title": "Booking policy",
+        "policy.body": "Tables are held for fifteen minutes. Parties of six or more are asked for a card to hold the booking — we charge only for a no-show, and only after we have tried to reach you. Cancel free up to 24 hours before.",
+        "larger.title": "Larger parties",
+        "larger.body": "Nine or more is the Coal Room, or a buyout of the whole room on Sundays. Write to events@emberwell.example and we will come back the same day.",
+        "gift.title": "Gift cards",
+        "gift.body": "Any amount, valid two years, redeemable against food, wine, and the set menu. Delivered as a printed card or straight to an inbox.",
+        "gift.link": "Buy a gift card",
+        "reserve.p.1": "We have your request and will confirm by email shortly.",
+        "reserve.label.1": "Date",
+        "reserve.label.2": "Time",
+        "reserve.option.1": "Select",
+        "reserve.label.3": "Party size",
+        "reserve.option.2": "Select",
+        "reserve.option.3": "1 guest",
+        "reserve.option.4": "2 guests",
+        "reserve.option.5": "3 guests",
+        "reserve.option.6": "4 guests",
+        "reserve.option.7": "5 guests",
+        "reserve.option.8": "6 guests",
+        "reserve.option.9": "7 guests",
+        "reserve.option.10": "8 guests",
+        "reserve.option.11": "9 or more — we will email you",
+        "reserve.label.4": "Full name",
+        "reserve.label.5": "Email",
+        "reserve.label.6": "Phone",
+        "reserve.label.7": "Occasion",
+        "reserve.span.1": "(optional)",
+        "reserve.option.12": "No occasion",
+        "reserve.option.13": "Birthday",
+        "reserve.option.14": "Anniversary",
+        "reserve.option.15": "Business dinner",
+        "reserve.option.16": "Celebration",
+        "reserve.label.8": "Allergies, access needs, anything else",
+        "reserve.placeholder.1": "Ines Marchetti",
+        "reserve.placeholder.2": "you@example.com",
+        "reserve.placeholder.3": "The kitchen cooks over open flame and shares boards — tell us what we need to know and we will tell you honestly what we can do."
+      }
+    },
+    "visit": {
+      "label": "Visit us",
+      "slots": [
+        {
+          "id": "visit.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for visit.eyebrow"
+        },
+        {
+          "id": "visit.title",
+          "kind": "text",
+          "description": "Author-marked content for visit.title"
+        },
+        {
+          "id": "visit.pin",
+          "kind": "text",
+          "description": "Author-marked content for visit.pin"
+        },
+        {
+          "id": "visit.map.sr",
+          "kind": "text",
+          "description": "Author-marked content for visit.map.sr"
+        },
+        {
+          "id": "visit.addr.h3",
+          "kind": "text",
+          "description": "Author-marked content for visit.addr.h3"
+        },
+        {
+          "id": "visit.addr.line1",
+          "kind": "text",
+          "description": "Author-marked content for visit.addr.line1"
+        },
+        {
+          "id": "visit.addr.line2",
+          "kind": "text",
+          "description": "Author-marked content for visit.addr.line2"
+        },
+        {
+          "id": "visit.addr.note",
+          "kind": "text",
+          "description": "Author-marked content for visit.addr.note"
+        },
+        {
+          "id": "visit.getting.h3",
+          "kind": "text",
+          "description": "Author-marked content for visit.getting.h3"
+        },
+        {
+          "id": "visit.getting.p",
+          "kind": "text",
+          "description": "Author-marked content for visit.getting.p"
+        },
+        {
+          "id": "visit.parking.h3",
+          "kind": "text",
+          "description": "Author-marked content for visit.parking.h3"
+        },
+        {
+          "id": "visit.parking.p",
+          "kind": "text",
+          "description": "Author-marked content for visit.parking.p"
+        },
+        {
+          "id": "visit.access.h3",
+          "kind": "text",
+          "description": "Author-marked content for visit.access.h3"
+        },
+        {
+          "id": "visit.access.p",
+          "kind": "text",
+          "description": "Author-marked content for visit.access.p"
+        },
+        {
+          "id": "visit.good.h3",
+          "kind": "text",
+          "description": "Author-marked content for visit.good.h3"
+        },
+        {
+          "id": "visit.good.p",
+          "kind": "text",
+          "description": "Author-marked content for visit.good.p"
+        },
+        {
+          "id": "visit.maps.cta",
+          "kind": "text",
+          "description": "Author-marked content for visit.maps.cta"
+        }
+      ],
+      "defaults": {
+        "visit.eyebrow": "Finding us",
+        "visit.title": "Behind the foundry gates on Vance Street",
+        "visit.pin": "Emberwell",
+        "visit.map.sr": "Map showing Emberwell at 18 Vance Street, Foundry Quarter.",
+        "visit.addr.h3": "Address",
+        "visit.addr.line1": "18 Vance Street",
+        "visit.addr.line2": "Foundry Quarter, N1 4QD",
+        "visit.addr.note": "The door is unmarked and black. If you have found the gates, you are in the right place — walk through and turn left.",
+        "visit.getting.h3": "Getting here",
+        "visit.getting.p": "Six minutes on foot from Foundry Cross station, exit 2. Night buses 43 and 271 stop at Vance Street after midnight. Bike racks are inside the gates.",
+        "visit.parking.h3": "Parking",
+        "visit.parking.p": "No car park. Metered spaces along Ashfield Road are free after 18:30, and the multi-storey on Kiln Lane is four minutes away.",
+        "visit.access.h3": "Access",
+        "visit.access.p": "Step-free from the street to the dining room and an accessible WC on the ground floor. The Coal Room is down sixteen stairs with no lift — tell us and we will bring the Coal Room menu upstairs instead.",
+        "visit.good.h3": "Good to know",
+        "visit.good.p": "The room is warm and it is loud. Children are welcome until 20:00. We are a no-tipping house — service is included in the prices you see on the card.",
+        "visit.maps.cta": "Open in maps"
+      }
+    },
+    "faq": {
+      "label": "Frequently asked questions",
+      "slots": [
+        {
+          "id": "faq.eyebrow",
+          "kind": "text",
+          "description": "Author-marked content for faq.eyebrow"
+        },
+        {
+          "id": "faq.title",
+          "kind": "text",
+          "description": "Author-marked content for faq.title"
+        },
+        {
+          "id": "faq.1.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.1.q"
+        },
+        {
+          "id": "faq.1.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.1.a"
+        },
+        {
+          "id": "faq.2.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.2.q"
+        },
+        {
+          "id": "faq.2.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.2.a"
+        },
+        {
+          "id": "faq.3.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.3.q"
+        },
+        {
+          "id": "faq.3.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.3.a"
+        },
+        {
+          "id": "faq.4.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.4.q"
+        },
+        {
+          "id": "faq.4.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.4.a"
+        },
+        {
+          "id": "faq.5.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.5.q"
+        },
+        {
+          "id": "faq.5.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.5.a"
+        },
+        {
+          "id": "faq.6.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.6.q"
+        },
+        {
+          "id": "faq.6.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.6.a"
+        },
+        {
+          "id": "faq.7.q",
+          "kind": "text",
+          "description": "Author-marked content for faq.7.q"
+        },
+        {
+          "id": "faq.7.a",
+          "kind": "text",
+          "description": "Author-marked content for faq.7.a"
+        }
+      ],
+      "defaults": {
+        "faq.eyebrow": "Before you come",
+        "faq.title": "Questions we get asked most",
+        "faq.1.q": "Can you cook for allergies and dietary requirements?",
+        "faq.1.a": "Mostly, and we will be honest when we cannot. Everything is cooked over one open hearth using shared boards and baskets, so we cannot promise zero cross-contact for severe allergies. Tell us when you book and again when you sit. There is always a full vegetarian path through the menu, and a vegan one with a day's notice.",
+        "faq.2.q": "Do you take walk-ins?",
+        "faq.2.a": "Four counter seats are held back every night and given out in person from opening. They go fastest on Friday and Saturday. The bar takes walk-ins for a glass and snacks whenever there is room.",
+        "faq.3.q": "Is there a dress code?",
+        "faq.3.a": "None. One practical warning: the room genuinely smells of woodsmoke, and so will your coat when you leave. Most people come to like it. Dry-clean-only silk is a brave choice.",
+        "faq.4.q": "Do you charge corkage?",
+        "faq.4.a": "25 a bottle, two bottles maximum per table, and not on Friday or Saturday. If it is something we do not stock and you are excited about it, we would rather you brought it than not.",
+        "faq.5.q": "Can I bring children?",
+        "faq.5.a": "Yes, until 20:00, in the dining room rather than at the counter — the fire is open and the pass is busy. High chairs are available and we will happily cook a smaller plate of whatever they will actually eat.",
+        "faq.6.q": "What happens if I need to cancel?",
+        "faq.6.a": "Cancel free up to 24 hours before. Inside that window, tables of six or more are charged 25 per person, waived if we can refill the table — which we usually can if you tell us early.",
+        "faq.7.q": "Are you hiring?",
+        "faq.7.a": "Usually. We train on the fire from scratch and do not expect prior live-fire experience. Write to work@emberwell.example with anything you like — a CV is fine, a paragraph about the best thing you ate this month is better."
+      }
+    },
+    "site-footer": {
+      "label": "Footer",
+      "slots": [
+        {
+          "id": "news.title",
+          "kind": "text",
+          "description": "Author-marked content for news.title"
+        },
+        {
+          "id": "news.note",
+          "kind": "text",
+          "description": "Author-marked content for news.note"
+        },
+        {
+          "id": "news.cta",
+          "kind": "text",
+          "description": "Author-marked content for news.cta"
+        },
+        {
+          "id": "footer.mark",
+          "kind": "text",
+          "description": "Author-marked content for footer.mark"
+        },
+        {
+          "id": "footer.blurb",
+          "kind": "text",
+          "description": "Author-marked content for footer.blurb"
+        },
+        {
+          "id": "footer.col2.heading",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.heading"
+        },
+        {
+          "id": "footer.col2.1",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.1"
+        },
+        {
+          "id": "footer.col2.2",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.2"
+        },
+        {
+          "id": "footer.col2.3",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.3"
+        },
+        {
+          "id": "footer.col2.4",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.4"
+        },
+        {
+          "id": "footer.col2.5",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.5"
+        },
+        {
+          "id": "footer.col2.6",
+          "kind": "text",
+          "description": "Author-marked content for footer.col2.6"
+        },
+        {
+          "id": "footer.col3.heading",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.heading"
+        },
+        {
+          "id": "footer.col3.1",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.1"
+        },
+        {
+          "id": "footer.col3.2",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.2"
+        },
+        {
+          "id": "footer.col3.3",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.3"
+        },
+        {
+          "id": "footer.col3.4",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.4"
+        },
+        {
+          "id": "footer.col3.5",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.5"
+        },
+        {
+          "id": "footer.col3.6",
+          "kind": "text",
+          "description": "Author-marked content for footer.col3.6"
+        },
+        {
+          "id": "footer.col4.heading",
+          "kind": "text",
+          "description": "Author-marked content for footer.col4.heading"
+        },
+        {
+          "id": "footer.hours.1",
+          "kind": "text",
+          "description": "Author-marked content for footer.hours.1"
+        },
+        {
+          "id": "footer.hours.2",
+          "kind": "text",
+          "description": "Author-marked content for footer.hours.2"
+        },
+        {
+          "id": "footer.hours.3",
+          "kind": "text",
+          "description": "Author-marked content for footer.hours.3"
+        },
+        {
+          "id": "footer.hours.4",
+          "kind": "text",
+          "description": "Author-marked content for footer.hours.4"
+        },
+        {
+          "id": "footer.address",
+          "kind": "text",
+          "description": "Author-marked content for footer.address"
+        },
+        {
+          "id": "footer.allergen",
+          "kind": "text",
+          "description": "Author-marked content for footer.allergen"
+        },
+        {
+          "id": "footer.copyright",
+          "kind": "text",
+          "description": "Author-marked content for footer.copyright"
+        },
+        {
+          "id": "sticky.cta",
+          "kind": "text",
+          "description": "Author-marked content for sticky.cta"
+        },
+        {
+          "id": "page.label.1",
+          "kind": "text",
+          "description": "Body copy for page.label.1"
+        },
+        {
+          "id": "page.a.2",
+          "kind": "text",
+          "description": "Body copy for page.a.2"
+        },
+        {
+          "id": "page.a.3",
+          "kind": "text",
+          "description": "Body copy for page.a.3"
+        },
+        {
+          "id": "page.a.4",
+          "kind": "text",
+          "description": "Body copy for page.a.4"
+        },
+        {
+          "id": "page.a.5",
+          "kind": "text",
+          "description": "Body copy for page.a.5"
+        },
+        {
+          "id": "page.a.6",
+          "kind": "text",
+          "description": "Body copy for page.a.6"
+        },
+        {
+          "id": "page.placeholder.1",
+          "kind": "text",
+          "description": "Body copy for page.placeholder.1"
+        }
+      ],
+      "defaults": {
+        "news.title": "The Kindling",
+        "news.note": "A short note every other Thursday: what is coming off the fire, which grower turned up with something unreasonable, and when tables open. No offers, no countdowns.",
+        "news.cta": "Subscribe",
+        "footer.mark": "Emberwell",
+        "footer.blurb": "A live-fire kitchen and cellar in the old Vance Street foundry. One hearth, forty-two seats, and everything cooked over wood since 2016.",
+        "footer.col2.heading": "The restaurant",
+        "footer.col2.1": "Menu",
+        "footer.col2.2": "The fire",
+        "footer.col2.3": "The kitchen",
+        "footer.col2.4": "The room",
+        "footer.col2.5": "Press",
+        "footer.col2.6": "Work with us",
+        "footer.col3.heading": "Visit",
+        "footer.col3.1": "Reserve a table",
+        "footer.col3.2": "The Coal Room",
+        "footer.col3.3": "Find us",
+        "footer.col3.4": "Questions",
+        "footer.col3.5": "Gift cards",
+        "footer.col3.6": "+1 555 0142",
+        "footer.col4.heading": "Hours",
+        "footer.hours.1": "Mon — Closed",
+        "footer.hours.2": "Tue – Thu — 17:30–23:00",
+        "footer.hours.3": "Fri – Sat — 12:00–00:00",
+        "footer.hours.4": "Sun — 12:00–21:00",
+        "footer.address": "18 Vance Street, N1 4QD",
+        "footer.allergen": "Allergen notice — all dishes are prepared over a single open hearth using shared boards, baskets and grills. We cannot guarantee any dish is free from cross-contact with gluten, dairy, nuts, sesame, fish, shellfish, egg or soy. Full ingredient information is available from the pass on request.",
+        "footer.copyright": "Emberwell. All rights reserved.",
+        "sticky.cta": "Reserve a table",
+        "page.label.1": "Email address",
+        "page.a.2": "Privacy",
+        "page.a.3": "Terms",
+        "page.a.4": "Accessibility",
+        "page.a.5": "Allergens",
+        "page.a.6": "Back to top ↑",
+        "page.placeholder.1": "you@example.com"
+      }
+    }
+  }
+}

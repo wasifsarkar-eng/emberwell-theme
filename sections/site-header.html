@@ -1,0 +1,69 @@
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ==================================================================
+     BLOCK A — PRELOADER
+     ================================================================== -->
+<div class="intro" id="intro" role="status" aria-live="polite" aria-label="Loading">
+  <canvas class="intro__embers" id="emberCanvas" aria-hidden="true"></canvas>
+  <div class="intro__inner">
+    <p class="intro__brand"><span data-copyed="brandfix.2"><span data-slot-id="brandfix.2" data-slot-kind="logo"><span style="font-family:'Parisienne',Georgia,serif;font-weight:400;font-style:normal;letter-spacing:0;font-size:1.50em;line-height:1;text-transform:none;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis">Emberwell</span></span></span></p>
+    <div class="intro__ring">
+      <svg class="intro__svg" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="intro__track" cx="50" cy="50" r="48"></circle>
+        <circle class="intro__arc" id="ringArc" cx="50" cy="50" r="48"></circle>
+      </svg>
+      <p class="intro__count"><span id="countValue">0</span><span class="intro__pct">%</span></p>
+    </div>
+    <p class="intro__status" id="introStatus"><span data-slot-id="page.p.1" data-slot-kind="text">{{page.p.1}}</span></p>
+  </div>
+</div>
+
+<!-- ==================================================================
+     BLOCK B — NAVIGATION
+     ================================================================== -->
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <a class="nav__brand" href="#top" data-copyed="nav.brand"><span data-slot-id="nav.brand" data-slot-kind="logo"><span style="display:inline-flex;align-items:center;gap:0.4em;white-space:nowrap"><svg viewBox="0 0 24 24" width="1.3em" height="1.3em" fill="none" stroke="var(--ember, currentColor)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;display:block"><path d="M6 20H9M12 20H9M9 20V15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 20V12C17 12 19.5 11 19.5 9C19.5 7.24264 19.5 4.5 19.5 4.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 8.5V4.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.49999 11C5.49991 13.1281 8.99999 15 8.99999 15C8.99999 15 12.5001 13.1281 13.5 11C14.5795 8.70257 13.5 4.5 13.5 4.5L4.49999 4.5C4.49999 4.5 3.42047 8.70257 4.49999 11Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="font-family:'Parisienne',Georgia,serif;font-weight:400;font-style:normal;letter-spacing:0;font-size:1.50em;line-height:1;text-transform:none;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis">Emberwell</span></span></span></a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="#menu" data-navlink data-copyed="nav.link.1"><span data-slot-id="nav.link.1" data-slot-kind="text">{{nav.link.1}}</span></a>
+      <a class="nav__link" href="#story" data-navlink data-copyed="nav.link.2"><span data-slot-id="nav.link.2" data-slot-kind="text">{{nav.link.2}}</span></a>
+      <a class="nav__link" href="#chef" data-navlink data-copyed="nav.link.3"><span data-slot-id="nav.link.3" data-slot-kind="text">{{nav.link.3}}</span></a>
+      <a class="nav__link" href="#gallery" data-navlink data-copyed="nav.link.4"><span data-slot-id="nav.link.4" data-slot-kind="text">{{nav.link.4}}</span></a>
+      <a class="nav__link" href="#private" data-navlink data-copyed="nav.link.5"><span data-slot-id="nav.link.5" data-slot-kind="text">{{nav.link.5}}</span></a>
+      <a class="nav__link" href="#visit" data-navlink data-copyed="nav.link.6"><span data-slot-id="nav.link.6" data-slot-kind="text">{{nav.link.6}}</span></a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="nav__phone" href="tel:+15550142" data-copyed="nav.phone"><span data-slot-id="nav.phone" data-slot-kind="text">{{nav.phone}}</span></a>
+      <a class="btn btn--ember nav__cta" href="#reserve"><span data-copyed="nav.cta"><span data-slot-id="nav.cta" data-slot-kind="text">{{nav.cta}}</span></span><span class="btn__dot"></span></a>
+      <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav class="drawer__links" aria-label="Mobile">
+    <a class="drawer__link" href="#menu"><span data-copyed="drawer.link.1"><span data-slot-id="drawer.link.1" data-slot-kind="text">{{drawer.link.1}}</span></span> <small>01</small></a>
+    <a class="drawer__link" href="#story"><span data-copyed="drawer.link.2"><span data-slot-id="drawer.link.2" data-slot-kind="text">{{drawer.link.2}}</span></span> <small>02</small></a>
+    <a class="drawer__link" href="#chef"><span data-copyed="drawer.link.3"><span data-slot-id="drawer.link.3" data-slot-kind="text">{{drawer.link.3}}</span></span> <small>03</small></a>
+    <a class="drawer__link" href="#gallery"><span data-copyed="drawer.link.4"><span data-slot-id="drawer.link.4" data-slot-kind="text">{{drawer.link.4}}</span></span> <small>04</small></a>
+    <a class="drawer__link" href="#private"><span data-copyed="drawer.link.5"><span data-slot-id="drawer.link.5" data-slot-kind="text">{{drawer.link.5}}</span></span> <small>05</small></a>
+    <a class="drawer__link" href="#visit"><span data-copyed="drawer.link.6"><span data-slot-id="drawer.link.6" data-slot-kind="text">{{drawer.link.6}}</span></span> <small>06</small></a>
+  </nav>
+  <div class="drawer__foot">
+    <a class="btn btn--ember" href="#reserve"><span data-copyed="drawer.cta"><span data-slot-id="drawer.cta" data-slot-kind="text">{{drawer.cta}}</span></span><span class="btn__dot"></span></a>
+    <a class="tlink" href="tel:+15550142" data-copyed="drawer.phone"><span data-slot-id="drawer.phone" data-slot-kind="text">{{drawer.phone}}</span></a>
+    <p class="label" style="color:var(--on-dark-faint)" data-copyed="drawer.addr"><span data-slot-id="drawer.addr" data-slot-kind="text">{{drawer.addr}}</span></p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ==================================================================
+     BLOCK C — HERO
+     ================================================================== -->

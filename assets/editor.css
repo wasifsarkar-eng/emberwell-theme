@@ -1,0 +1,9 @@
+/* Editor only. Undoes the page's entrance animations so sections preview
+   filled in — the block editor never runs the scripts that would reveal them.
+   Generated from the template's own CSS; see editorCss() in wp-export. */
+[data-reveal],[data-scroll],[data-animate]{opacity:1!important;transform:none!important}
+[data-reveal]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+.letter{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+.word{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+.plate__img{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+.dishpeek{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}

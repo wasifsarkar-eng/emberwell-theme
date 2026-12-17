@@ -1,0 +1,161 @@
+<section class="section section--bone" id="reserve">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div style="display:grid;gap:1.25rem">
+        <p class="section-head__eyebrow label" data-reveal data-copyed="reserve.eyebrow"><span data-slot-id="reserve.eyebrow" data-slot-kind="text">{{reserve.eyebrow}}</span></p>
+        <h2 class="section-head__title display" data-reveal data-copyed="reserve.title"><span data-slot-id="reserve.title" data-slot-kind="text">{{reserve.title}}</span></h2>
+      </div>
+      <p class="section-head__note" data-reveal data-copyed="reserve.note"><span data-slot-id="reserve.note" data-slot-kind="text">{{reserve.note}}</span></p>
+    </div>
+
+    <div class="reserve__grid">
+      <div>
+        <form class="form" id="reserveForm" novalidate>
+          <div class="form__row form__row--3">
+            <div class="field">
+              <label class="field__label" for="r-date"><span data-slot-id="reserve.label.1" data-slot-kind="text">{{reserve.label.1}}</span></label>
+              <input class="field__control" id="r-date" name="date" type="date" required>
+              <span class="field__error" data-error-for="r-date"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="r-time"><span data-slot-id="reserve.label.2" data-slot-kind="text">{{reserve.label.2}}</span></label>
+              <select class="field__control" id="r-time" name="time" required>
+                <option value="">{{reserve.option.1}}</option>
+                <option>17:30</option><option>18:00</option><option>18:30</option>
+                <option>19:00</option><option>19:30</option><option>20:00</option>
+                <option>20:30</option><option>21:00</option><option>21:30</option>
+              </select>
+              <span class="field__error" data-error-for="r-time"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="r-party"><span data-slot-id="reserve.label.3" data-slot-kind="text">{{reserve.label.3}}</span></label>
+              <select class="field__control" id="r-party" name="party" required>
+                <option value="">{{reserve.option.2}}</option>
+                <option>{{reserve.option.3}}</option><option>{{reserve.option.4}}</option><option>{{reserve.option.5}}</option>
+                <option>{{reserve.option.6}}</option><option>{{reserve.option.7}}</option><option>{{reserve.option.8}}</option>
+                <option>{{reserve.option.9}}</option><option>{{reserve.option.10}}</option>
+                <option>{{reserve.option.11}}</option>
+              </select>
+              <span class="field__error" data-error-for="r-party"></span>
+            </div>
+          </div>
+
+          <fieldset class="field" style="border:0;padding:0;margin:0">
+            <legend class="field__label" style="padding:0;margin-bottom:.5rem" data-copyed="seating.legend"><span data-slot-id="seating.legend" data-slot-kind="text">{{seating.legend}}</span></legend>
+            <div class="seating">
+              <label class="seating__opt">
+                <input type="radio" name="seating" value="counter" checked>
+                <span class="seating__box">
+                  <span class="seating__name" data-copyed="seating.1.name"><span data-slot-id="seating.1.name" data-slot-kind="text">{{seating.1.name}}</span></span>
+                  <span class="seating__hint" data-copyed="seating.1.hint"><span data-slot-id="seating.1.hint" data-slot-kind="text">{{seating.1.hint}}</span></span>
+                </span>
+              </label>
+              <label class="seating__opt">
+                <input type="radio" name="seating" value="room">
+                <span class="seating__box">
+                  <span class="seating__name" data-copyed="seating.2.name"><span data-slot-id="seating.2.name" data-slot-kind="text">{{seating.2.name}}</span></span>
+                  <span class="seating__hint" data-copyed="seating.2.hint"><span data-slot-id="seating.2.hint" data-slot-kind="text">{{seating.2.hint}}</span></span>
+                </span>
+              </label>
+              <label class="seating__opt">
+                <input type="radio" name="seating" value="coal">
+                <span class="seating__box">
+                  <span class="seating__name" data-copyed="seating.3.name"><span data-slot-id="seating.3.name" data-slot-kind="text">{{seating.3.name}}</span></span>
+                  <span class="seating__hint" data-copyed="seating.3.hint"><span data-slot-id="seating.3.hint" data-slot-kind="text">{{seating.3.hint}}</span></span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__row form__row--2">
+            <div class="field">
+              <label class="field__label" for="r-name"><span data-slot-id="reserve.label.4" data-slot-kind="text">{{reserve.label.4}}</span></label>
+              <input class="field__control" id="r-name" name="name" type="text" placeholder="{{reserve.placeholder.1}}" autocomplete="name" required>
+              <span class="field__error" data-error-for="r-name"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="r-email"><span data-slot-id="reserve.label.5" data-slot-kind="text">{{reserve.label.5}}</span></label>
+              <input class="field__control" id="r-email" name="email" type="email" placeholder="{{reserve.placeholder.2}}" autocomplete="email" required>
+              <span class="field__error" data-error-for="r-email"></span>
+            </div>
+          </div>
+
+          <div class="form__row form__row--2">
+            <div class="field">
+              <label class="field__label" for="r-phone"><span data-slot-id="reserve.label.6" data-slot-kind="text">{{reserve.label.6}}</span></label>
+              <input class="field__control" id="r-phone" name="phone" type="tel" placeholder="+1 555 0142" autocomplete="tel">
+              <span class="field__error" data-error-for="r-phone"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="r-occasion"><span data-slot-id="reserve.label.7" data-slot-kind="text">{{reserve.label.7}}</span> <span style="text-transform:none;letter-spacing:0"><span data-slot-id="reserve.span.1" data-slot-kind="text">{{reserve.span.1}}</span></span></label>
+              <select class="field__control" id="r-occasion" name="occasion">
+                <option value="">{{reserve.option.12}}</option>
+                <option>{{reserve.option.13}}</option><option>{{reserve.option.14}}</option>
+                <option>{{reserve.option.15}}</option><option>{{reserve.option.16}}</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="r-notes"><span data-slot-id="reserve.label.8" data-slot-kind="text">{{reserve.label.8}}</span></label>
+            <textarea class="field__control" id="r-notes" name="notes" placeholder="{{reserve.placeholder.3}}"></textarea>
+          </div>
+
+          <label class="form__consent">
+            <input type="checkbox" id="r-consent" name="consent">
+            <span data-copyed="reserve.consent"><span data-slot-id="reserve.consent" data-slot-kind="text">{{reserve.consent}}</span></span>
+          </label>
+
+          <div class="form__submit">
+            <button class="btn btn--ember" type="submit"><span data-copyed="reserve.submit"><span data-slot-id="reserve.submit" data-slot-kind="text">{{reserve.submit}}</span></span><span class="btn__dot"></span></button>
+            <span class="form__smallprint" data-copyed="reserve.smallprint"><span data-slot-id="reserve.smallprint" data-slot-kind="text">{{reserve.smallprint}}</span></span>
+          </div>
+        </form>
+
+        <div class="form__success" id="reserveSuccess" role="status" aria-live="polite">
+          <h3 data-copyed="reserve.success.title"><span data-slot-id="reserve.success.title" data-slot-kind="text">{{reserve.success.title}}</span></h3>
+          <p id="successDetail"><span data-slot-id="reserve.p.1" data-slot-kind="text">{{reserve.p.1}}</span></p>
+          <p style="font-size:var(--t-small);color:var(--on-light-dim)" data-copyed="reserve.success.note"><span data-slot-id="reserve.success.note" data-slot-kind="text">{{reserve.success.note}}</span></p>
+          <button class="tlink" type="button" id="resetForm" style="justify-self:start">
+            <span data-copyed="reserve.success.reset"><span data-slot-id="reserve.success.reset" data-slot-kind="text">{{reserve.success.reset}}</span></span> <span class="tlink__arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="reserve__aside">
+        <div class="infocard">
+          <h3 class="infocard__title" data-copyed="hours.title"><span data-slot-id="hours.title" data-slot-kind="text">{{hours.title}}</span></h3>
+          <div class="hours" id="hours">
+            <div class="hours__row is-closed" data-day="1"><span data-copyed="hours.1.day"><span data-slot-id="hours.1.day" data-slot-kind="text">{{hours.1.day}}</span></span><span data-copyed="hours.1.time"><span data-slot-id="hours.1.time" data-slot-kind="text">{{hours.1.time}}</span></span></div>
+            <div class="hours__row" data-day="2"><span data-copyed="hours.2.day"><span data-slot-id="hours.2.day" data-slot-kind="text">{{hours.2.day}}</span></span><span data-copyed="hours.2.time"><span data-slot-id="hours.2.time" data-slot-kind="text">{{hours.2.time}}</span></span></div>
+            <div class="hours__row" data-day="3"><span data-copyed="hours.3.day"><span data-slot-id="hours.3.day" data-slot-kind="text">{{hours.3.day}}</span></span><span data-copyed="hours.3.time"><span data-slot-id="hours.3.time" data-slot-kind="text">{{hours.3.time}}</span></span></div>
+            <div class="hours__row" data-day="4"><span data-copyed="hours.4.day"><span data-slot-id="hours.4.day" data-slot-kind="text">{{hours.4.day}}</span></span><span data-copyed="hours.4.time"><span data-slot-id="hours.4.time" data-slot-kind="text">{{hours.4.time}}</span></span></div>
+            <div class="hours__row" data-day="5"><span data-copyed="hours.5.day"><span data-slot-id="hours.5.day" data-slot-kind="text">{{hours.5.day}}</span></span><span data-copyed="hours.5.time"><span data-slot-id="hours.5.time" data-slot-kind="text">{{hours.5.time}}</span></span></div>
+            <div class="hours__row" data-day="6"><span data-copyed="hours.6.day"><span data-slot-id="hours.6.day" data-slot-kind="text">{{hours.6.day}}</span></span><span data-copyed="hours.6.time"><span data-slot-id="hours.6.time" data-slot-kind="text">{{hours.6.time}}</span></span></div>
+            <div class="hours__row" data-day="0"><span data-copyed="hours.7.day"><span data-slot-id="hours.7.day" data-slot-kind="text">{{hours.7.day}}</span></span><span data-copyed="hours.7.time"><span data-slot-id="hours.7.time" data-slot-kind="text">{{hours.7.time}}</span></span></div>
+          </div>
+        </div>
+
+        <div class="infocard">
+          <h3 class="infocard__title" data-copyed="policy.title"><span data-slot-id="policy.title" data-slot-kind="text">{{policy.title}}</span></h3>
+          <p class="infocard__body" data-copyed="policy.body"><span data-slot-id="policy.body" data-slot-kind="text">{{policy.body}}</span></p>
+        </div>
+
+        <div class="infocard">
+          <h3 class="infocard__title" data-copyed="larger.title"><span data-slot-id="larger.title" data-slot-kind="text">{{larger.title}}</span></h3>
+          <p class="infocard__body" data-copyed="larger.body"><span data-slot-id="larger.body" data-slot-kind="text">{{larger.body}}</span></p>
+        </div>
+
+        <div class="infocard">
+          <h3 class="infocard__title" data-copyed="gift.title"><span data-slot-id="gift.title" data-slot-kind="text">{{gift.title}}</span></h3>
+          <p class="infocard__body" data-copyed="gift.body"><span data-slot-id="gift.body" data-slot-kind="text">{{gift.body}}</span></p>
+          <a class="tlink" href="#" style="justify-self:start"><span data-copyed="gift.link"><span data-slot-id="gift.link" data-slot-kind="text">{{gift.link}}</span></span> <span class="tlink__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================================
+     BLOCK M — VISIT
+     ================================================================== -->

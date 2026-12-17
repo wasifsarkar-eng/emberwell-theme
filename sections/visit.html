@@ -1,0 +1,50 @@
+<section class="section section--dark" id="visit">
+  <div class="shell">
+    <div class="section-head">
+      <p class="section-head__eyebrow label" data-reveal data-copyed="visit.eyebrow"><span data-slot-id="visit.eyebrow" data-slot-kind="text">{{visit.eyebrow}}</span></p>
+      <h2 class="section-head__title display section-head__title--wide" data-reveal data-copyed="visit.title"><span data-slot-id="visit.title" data-slot-kind="text">{{visit.title}}</span></h2>
+    </div>
+
+    <div class="visit__grid">
+      <div class="visit__map" data-reveal>
+        <canvas id="mapCanvas" aria-hidden="true"></canvas>
+        <div class="visit__pin" aria-hidden="true">
+          <span class="visit__pin-dot"></span>
+          <span class="visit__pin-label" data-copyed="visit.pin"><span data-slot-id="visit.pin" data-slot-kind="text">{{visit.pin}}</span></span>
+        </div>
+        <span class="sr-only" data-copyed="visit.map.sr"><span data-slot-id="visit.map.sr" data-slot-kind="text">{{visit.map.sr}}</span></span>
+      </div>
+
+      <div class="visit__details">
+        <div class="visit__block" data-reveal>
+          <h3 data-copyed="visit.addr.h3"><span data-slot-id="visit.addr.h3" data-slot-kind="text">{{visit.addr.h3}}</span></h3>
+          <p class="visit__address"><span data-copyed="visit.addr.line1"><span data-slot-id="visit.addr.line1" data-slot-kind="text">{{visit.addr.line1}}</span></span><br><span data-copyed="visit.addr.line2"><span data-slot-id="visit.addr.line2" data-slot-kind="text">{{visit.addr.line2}}</span></span></p>
+          <p data-copyed="visit.addr.note"><span data-slot-id="visit.addr.note" data-slot-kind="text">{{visit.addr.note}}</span></p>
+        </div>
+        <div class="visit__block" data-reveal>
+          <h3 data-copyed="visit.getting.h3"><span data-slot-id="visit.getting.h3" data-slot-kind="text">{{visit.getting.h3}}</span></h3>
+          <p data-copyed="visit.getting.p"><span data-slot-id="visit.getting.p" data-slot-kind="text">{{visit.getting.p}}</span></p>
+        </div>
+        <div class="visit__block" data-reveal>
+          <h3 data-copyed="visit.parking.h3"><span data-slot-id="visit.parking.h3" data-slot-kind="text">{{visit.parking.h3}}</span></h3>
+          <p data-copyed="visit.parking.p"><span data-slot-id="visit.parking.p" data-slot-kind="text">{{visit.parking.p}}</span></p>
+        </div>
+        <div class="visit__block" data-reveal>
+          <h3 data-copyed="visit.access.h3"><span data-slot-id="visit.access.h3" data-slot-kind="text">{{visit.access.h3}}</span></h3>
+          <p data-copyed="visit.access.p"><span data-slot-id="visit.access.p" data-slot-kind="text">{{visit.access.p}}</span></p>
+        </div>
+        <div class="visit__block" data-reveal>
+          <h3 data-copyed="visit.good.h3"><span data-slot-id="visit.good.h3" data-slot-kind="text">{{visit.good.h3}}</span></h3>
+          <p data-copyed="visit.good.p"><span data-slot-id="visit.good.p" data-slot-kind="text">{{visit.good.p}}</span></p>
+        </div>
+        <div data-reveal>
+          <a class="btn btn--ghost-dark" href="https://maps.google.com/?q=18+Vance+Street" target="_blank" rel="noopener" data-copyed="visit.maps.cta"><span data-slot-id="visit.maps.cta" data-slot-kind="text">{{visit.maps.cta}}</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================================
+     BLOCK N — FAQ
+     ================================================================== -->

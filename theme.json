@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": false,
+    "useRootPaddingAwareAlignments": false,
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "100%"
+    },
+    "spacing": {
+      "padding": false,
+      "margin": false,
+      "blockGap": false
+    },
+    "typography": {
+      "fluid": false
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false
+    }
+  },
+  "styles": {}
+}

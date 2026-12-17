@@ -1,0 +1,65 @@
+<section class="section section--clay" id="story">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div style="display:grid;gap:1.25rem">
+        <p class="section-head__eyebrow label" data-reveal data-copyed="story.eyebrow"><span data-slot-id="story.eyebrow" data-slot-kind="text">{{story.eyebrow}}</span></p>
+        <h2 class="section-head__title display" data-reveal data-copyed="story.title"><span data-slot-id="story.title" data-slot-kind="text">{{story.title}}</span></h2>
+      </div>
+      <p class="section-head__note" data-reveal data-copyed="story.note"><span data-slot-id="story.note" data-slot-kind="text">{{story.note}}</span></p>
+    </div>
+
+    <div class="story__grid">
+      <div class="story__stack">
+        <div data-reveal>
+          <p class="story__body" data-copyed="story.body.1"><span data-slot-id="story.body.1" data-slot-kind="text">{{story.body.1}}</span></p>
+          <p class="story__body" data-copyed="story.body.2"><span data-slot-id="story.body.2" data-slot-kind="text">{{story.body.2}}</span></p>
+        </div>
+
+        <blockquote class="story__pull" data-reveal data-copyed="story.pull"><span data-slot-id="story.pull" data-slot-kind="text">{{story.pull}}</span></blockquote>
+
+        <div data-reveal>
+          <p class="story__body" data-copyed="story.body.3"><span data-slot-id="story.body.3" data-slot-kind="text">{{story.body.3}}</span></p>
+        </div>
+
+        <a class="tlink" href="#menu" data-reveal>
+          <span data-copyed="story.link"><span data-slot-id="story.link" data-slot-kind="text">{{story.link}}</span></span> <span class="tlink__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <figure class="story__figure" data-reveal>
+        <div class="plate" data-plate="ember" data-seed="12" style="aspect-ratio:4/5">
+          <canvas class="plate__canvas" aria-hidden="true"></canvas>
+          <img data-slot-id="story.img" data-slot-kind="image" class="plate__img" loading="lazy" decoding="async" data-imged="story.img" src="{{story.img}}" alt="{{story.img.alt}}">
+          <div class="plate__cap">
+            <span class="plate__cap-title" data-copyed="story.cap.title"><span data-slot-id="story.cap.title" data-slot-kind="text">{{story.cap.title}}</span></span>
+            <span class="plate__cap-meta" data-copyed="story.cap.meta"><span data-slot-id="story.cap.meta" data-slot-kind="text">{{story.cap.meta}}</span></span>
+          </div>
+        </div>
+        <figcaption class="story__figcap" data-copyed="story.figcap"><span data-slot-id="story.figcap" data-slot-kind="text">{{story.figcap}}</span></figcaption>
+      </figure>
+    </div>
+
+    <dl class="stats">
+      <div class="stat" data-reveal>
+        <dt class="stat__term" data-copyed="stat.term.1"><span data-slot-id="stat.term.1" data-slot-kind="text">{{stat.term.1}}</span></dt>
+        <dd class="stat__value" data-copyed="stat.val.1"><span data-slot-id="stat.val.1" data-slot-kind="text">{{stat.val.1}}</span></dd>
+      </div>
+      <div class="stat" data-reveal>
+        <dt class="stat__term" data-copyed="stat.term.2"><span data-slot-id="stat.term.2" data-slot-kind="text">{{stat.term.2}}</span></dt>
+        <dd class="stat__value"><span data-copyed="stat.val.2"><span data-slot-id="stat.val.2" data-slot-kind="text">{{stat.val.2}}</span></span><em data-copyed="stat.unit.2"><span data-slot-id="stat.unit.2" data-slot-kind="text">{{stat.unit.2}}</span></em></dd>
+      </div>
+      <div class="stat" data-reveal>
+        <dt class="stat__term" data-copyed="stat.term.3"><span data-slot-id="stat.term.3" data-slot-kind="text">{{stat.term.3}}</span></dt>
+        <dd class="stat__value"><span data-copyed="stat.val.3"><span data-slot-id="stat.val.3" data-slot-kind="text">{{stat.val.3}}</span></span><em data-copyed="stat.unit.3"><span data-slot-id="stat.unit.3" data-slot-kind="text">{{stat.unit.3}}</span></em></dd>
+      </div>
+      <div class="stat" data-reveal>
+        <dt class="stat__term" data-copyed="stat.term.4"><span data-slot-id="stat.term.4" data-slot-kind="text">{{stat.term.4}}</span></dt>
+        <dd class="stat__value" data-copyed="stat.val.4"><span data-slot-id="stat.val.4" data-slot-kind="text">{{stat.val.4}}</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ==================================================================
+     BLOCK F — MENU
+     ================================================================== -->
